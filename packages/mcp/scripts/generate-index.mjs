@@ -208,13 +208,7 @@ async function main() {
     },
   };
 
-  fs.mkdirSync(path.dirname(outPath), { recursive: true });
-  fs.writeFileSync(outPath, JSON.stringify(index, null, 2) + "\n");
-
-  console.log(
-    `Wrote ${outPath} (${index.components.length} catalog, ${index.icons.length} icons, ${index.registry.length} registry)`,
-  );
-
+  // Check before writing, so a failed run leaves the last good index in place.
   const animated = bySlug.get("my-animated-button");
   if (!animated || animated.componentName !== "animated-button") {
     throw new Error("slug my-animated-button must map to animated-button");
@@ -227,6 +221,13 @@ async function main() {
       `Icons missing from registry.json: ${missing.map((i) => i.registryName).join(", ") || "all"}`,
     );
   }
+
+  fs.mkdirSync(path.dirname(outPath), { recursive: true });
+  fs.writeFileSync(outPath, JSON.stringify(index, null, 2) + "\n");
+
+  console.log(
+    `Wrote ${outPath} (${index.components.length} catalog, ${index.icons.length} icons, ${index.registry.length} registry)`,
+  );
 }
 
 await main();

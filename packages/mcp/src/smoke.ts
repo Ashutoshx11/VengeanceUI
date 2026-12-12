@@ -71,6 +71,7 @@ assert(
   "logos query should list only logos",
 );
 assert(searchIcons("no-such-thing").length === 0, "icon search should miss");
+assert(searchIcons("🗑️").length === 0, "a query without words should miss");
 assert(resolveIcon("TrashIcon") === resolveIcon("icon-trash"), "icon resolve failed");
 assert(resolveRegistryName("TrashIcon") === "icon-trash", "icon install name failed");
 

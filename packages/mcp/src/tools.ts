@@ -10,6 +10,9 @@ import {
 } from "./search.js";
 import type { PackageManager } from "./types.js";
 
+const NAME_INPUT =
+  "Catalog slug or registry componentName (animated-button), or an icon or logo (TrashIcon, icon-trash, logo-github)";
+
 function text(data: unknown) {
   return {
     content: [
@@ -103,7 +106,7 @@ export function registerTools(server: McpServer) {
     input({
       name: z
         .string()
-        .describe("Catalog slug or registry componentName"),
+        .describe(NAME_INPUT),
     }),
     async ({ name }: { name: string }) => {
       const component = resolveComponent(name) ?? resolveIcon(name);
@@ -118,11 +121,11 @@ export function registerTools(server: McpServer) {
 
   server.tool(
     "get_install_command",
-    "Return the shadcn CLI add command for a VengeanceUI registry component.",
+    "Return the shadcn CLI add command for a VengeanceUI component, icon or logo.",
     input({
       name: z
         .string()
-        .describe("Catalog slug or registry componentName"),
+        .describe(NAME_INPUT),
       packageManager: z
         .enum(["npm", "pnpm", "bun", "yarn"])
         .optional()
@@ -149,7 +152,7 @@ export function registerTools(server: McpServer) {
     input({
       name: z
         .string()
-        .describe("Catalog slug or registry componentName"),
+        .describe(NAME_INPUT),
     }),
     async ({ name }: { name: string }) => {
       const componentName = resolveRegistryName(name);

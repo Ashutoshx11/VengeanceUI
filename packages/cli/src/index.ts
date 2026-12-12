@@ -106,12 +106,6 @@ program
 
 const argv = process.argv.slice();
 
-// interactive-commander treats a finished --version as an error and exits with 1.
-if (argv[2] === "--version" || argv[2] === "-V") {
-  console.log(version);
-  process.exit(0);
-}
-
 const skipInteractive =
   argv.includes("-y") ||
   argv.includes("--yes") ||
@@ -123,13 +117,18 @@ if (skipInteractive && !argv.includes("--no-interactive")) {
   argv.push("--no-interactive");
 }
 
-try {
-  await program
-    .interactive("-I, --no-interactive", "disable interactive prompts")
-    .parseAsync(argv);
-} catch (err) {
-  const message = err instanceof Error ? err.message : String(err);
-  if (message.includes("commander.help")) process.exit(0);
-  error(message);
-  process.exit(1);
+// interactive-commander treats a finished --version as an error and exits with 1.
+if (argv[2] === "--version" || argv[2] === "-V") {
+  console.log(version);
+} else {
+  try {
+    await program
+      .interactive("-I, --no-interactive", "disable interactive prompts")
+      .parseAsync(argv);
+  } catch (err) {
+    const message = err instanceof Error ? err.message : String(err);
+    if (message.includes("commander.help")) process.exit(0);
+    error(message);
+    process.exit(1);
+  }
 }

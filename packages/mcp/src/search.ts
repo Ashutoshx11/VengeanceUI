@@ -58,6 +58,7 @@ export function searchIcons(
   const pool = index.icons.filter(
     (icon) => !cat || icon.category.toLowerCase() === cat,
   );
+  if (all.length === 0 && query.trim()) return [];
   if (wanted.length === 0) {
     return all.some((word) => /^(?:logos?|brand)$/.test(word))
       ? pool.filter((icon) => icon.category === "Logos")
