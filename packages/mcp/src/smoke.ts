@@ -3,9 +3,18 @@
  * Local smoke checks for tool handlers (no stdio).
  * Run: node --import tsx  — or after build: node dist/smoke.js
  */
-import { resolveComponent, resolveRegistryName } from "./index-data.js";
+import {
+  resolveComponent,
+  resolveIcon,
+  resolveRegistryName,
+} from "./index-data.js";
 import { getShadcnAddCommand, fetchComponentSource } from "./registry.js";
-import { listCategories, searchComponents, listRegistry } from "./search.js";
+import {
+  listCategories,
+  searchComponents,
+  searchIcons,
+  listRegistry,
+} from "./search.js";
 
 function assert(cond: unknown, msg: string): asserts cond {
   if (!cond) throw new Error(msg);
@@ -48,6 +57,23 @@ assert(
 
 assert(listRegistry().length >= 100, "registry list too small");
 
+const firstIcon = (query: string) => searchIcons(query)[0]?.registryName;
+assert(firstIcon("trash") === "icon-trash", "icon search by name failed");
+assert(firstIcon("animated trash icon") === "icon-trash", "icon filler words failed");
+assert(firstIcon("spinner") === "icon-status", "icon search by keyword failed");
+assert(firstIcon("copy to clipboard") === "icon-copy", "icon phrase search failed");
+assert(firstIcon("dark mode") === "icon-theme", "icon partial match failed");
+assert(firstIcon("github logo") === "logo-github", "logo search failed");
+assert(firstIcon("x") === "logo-x", "exact icon name should come first");
+assert(searchIcons("").length >= 160, "icon list too small");
+assert(
+  searchIcons("logos").every((icon) => icon.category === "Logos"),
+  "logos query should list only logos",
+);
+assert(searchIcons("no-such-thing").length === 0, "icon search should miss");
+assert(resolveIcon("TrashIcon") === resolveIcon("icon-trash"), "icon resolve failed");
+assert(resolveRegistryName("TrashIcon") === "icon-trash", "icon install name failed");
+
 const source = await fetchComponentSource("animated-button");
 assert(source.name === "animated-button", "source name mismatch");
 assert(Array.isArray(source.files) && source.files.length > 0, "no source files");
@@ -55,6 +81,7 @@ assert(Array.isArray(source.files) && source.files.length > 0, "no source files"
 console.log("smoke ok", {
   categories: categories.length,
   searchHits: search.length,
+  icons: searchIcons("").length,
   registry: listRegistry().length,
   install,
   sourceFiles: source.files?.length,

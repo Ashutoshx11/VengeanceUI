@@ -1,9 +1,13 @@
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import type { ComponentEntry, ComponentIndex } from "./types.js";
+import type { ComponentEntry, ComponentIndex, IconEntry } from "./types.js";
 
 const packageRoot = join(dirname(fileURLToPath(import.meta.url)), "..");
+
+export const PACKAGE_VERSION: string = JSON.parse(
+  readFileSync(join(packageRoot, "package.json"), "utf8"),
+).version;
 
 interface IndexLookups {
   index: ComponentIndex;
@@ -11,6 +15,7 @@ interface IndexLookups {
   byComponentName: Map<string, ComponentEntry>;
   byDisplayName: Map<string, ComponentEntry>;
   byRegistryName: Map<string, string>;
+  byIconName: Map<string, IconEntry>;
 }
 
 let cached: IndexLookups | null = null;
@@ -55,7 +60,20 @@ function buildLookups(index: ComponentIndex): IndexLookups {
     byRegistryName.set(entry.name.toLowerCase(), entry.name);
   }
 
-  return { index, bySlug, byComponentName, byDisplayName, byRegistryName };
+  const byIconName = new Map<string, IconEntry>();
+  for (const icon of index.icons) {
+    byIconName.set(icon.name.toLowerCase(), icon);
+    byIconName.set(icon.registryName.toLowerCase(), icon);
+  }
+
+  return {
+    index,
+    bySlug,
+    byComponentName,
+    byDisplayName,
+    byRegistryName,
+    byIconName,
+  };
 }
 
 function getLookups(): IndexLookups {
@@ -84,9 +102,17 @@ export function resolveComponent(query: string): ComponentEntry | null {
   );
 }
 
+/** Resolve an icon or logo by component name (TrashIcon) or registry name (icon-trash). */
+export function resolveIcon(query: string): IconEntry | null {
+  return getLookups().byIconName.get(query.trim().toLowerCase()) ?? null;
+}
+
 export function resolveRegistryName(query: string): string | null {
   const component = resolveComponent(query);
   if (component) return component.componentName;
+
+  const icon = resolveIcon(query);
+  if (icon) return icon.registryName;
 
   const normalized = query.trim().toLowerCase();
   if (!normalized) return null;

@@ -1,9 +1,4 @@
 {
-  "packages/mcp/src/tools.ts": {
-    "@typescript-eslint/no-explicit-any": {
-      "count": 4
-    }
-  },
   "scratch_parser.js": {
     "@typescript-eslint/no-require-imports": {
       "count": 1
