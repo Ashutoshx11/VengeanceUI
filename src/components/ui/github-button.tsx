@@ -30,7 +30,7 @@ export function GithubButton(){
   return (
     <div className='flex justify-center'>
       <a
-        href='https://github.com/Ashutoshx7/VengeanceUI'
+        href='https://github.com/Ashutoshx11/VengeanceUI'
         target='_blank'
         className='relative inline-block w-8 h-[2em] mx-auto group dark:bg-black bg-white dark:border-white border-black border-2 rounded-lg'
       >

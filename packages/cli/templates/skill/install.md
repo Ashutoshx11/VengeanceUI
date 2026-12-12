@@ -26,18 +26,18 @@ npx shadcn@latest init
 
 ## Add a component
 
-Registry base: `https://raw.githubusercontent.com/Ashutoshx7/VengeanceUI/main/public/r`
+Registry base: `https://raw.githubusercontent.com/Ashutoshx11/VengeanceUI/main/public/r`
 
 ```bash
-npx shadcn@latest add https://raw.githubusercontent.com/Ashutoshx7/VengeanceUI/main/public/r/{componentName}.json
+npx shadcn@latest add https://raw.githubusercontent.com/Ashutoshx11/VengeanceUI/main/public/r/{componentName}.json
 ```
 
 Examples:
 
 ```bash
-npx shadcn@latest add https://raw.githubusercontent.com/Ashutoshx7/VengeanceUI/main/public/r/animated-button.json
-pnpm dlx shadcn@latest add https://raw.githubusercontent.com/Ashutoshx7/VengeanceUI/main/public/r/gooey-text-reveal.json
-bunx shadcn@latest add https://raw.githubusercontent.com/Ashutoshx7/VengeanceUI/main/public/r/spotlight-navbar.json
+npx shadcn@latest add https://raw.githubusercontent.com/Ashutoshx11/VengeanceUI/main/public/r/animated-button.json
+pnpm dlx shadcn@latest add https://raw.githubusercontent.com/Ashutoshx11/VengeanceUI/main/public/r/gooey-text-reveal.json
+bunx shadcn@latest add https://raw.githubusercontent.com/Ashutoshx11/VengeanceUI/main/public/r/spotlight-navbar.json
 ```
 
 Prefer MCP `get_install_command` so the package manager and **componentName** (not docs slug) are correct.

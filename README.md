@@ -13,14 +13,14 @@
 ---
 
 <p align="center">
-  <a href="https://github.com/Ashutoshx7/VengeanceUI/stargazers">
-    <img src="https://img.shields.io/github/stars/Ashutoshx7/VengeanceUI?style=social" alt="GitHub stars" />
+  <a href="https://github.com/Ashutoshx11/VengeanceUI/stargazers">
+    <img src="https://img.shields.io/github/stars/Ashutoshx11/VengeanceUI?style=social" alt="GitHub stars" />
   </a>
-  <a href="https://github.com/Ashutoshx7/VengeanceUI/forks">
-    <img src="https://img.shields.io/github/forks/Ashutoshx7/VengeanceUI?style=social" alt="GitHub forks" />
+  <a href="https://github.com/Ashutoshx11/VengeanceUI/forks">
+    <img src="https://img.shields.io/github/forks/Ashutoshx11/VengeanceUI?style=social" alt="GitHub forks" />
   </a>
-  <a href="https://github.com/Ashutoshx7/VengeanceUI/issues">
-    <img src="https://img.shields.io/github/issues/Ashutoshx7/VengeanceUI?style=social" alt="GitHub issues" />
+  <a href="https://github.com/Ashutoshx11/VengeanceUI/issues">
+    <img src="https://img.shields.io/github/issues/Ashutoshx11/VengeanceUI?style=social" alt="GitHub issues" />
   </a>
 </p>
 
@@ -127,19 +127,19 @@ It is made for developers who want to move fast without compromising design.
 
 ## Star History
 
-<a href="https://star-history.com/#Ashutoshx7/VengeanceUI&Date">
+<a href="https://star-history.com/#Ashutoshx11/VengeanceUI&Date">
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://api.star-history.com/svg?repos=Ashutoshx7/VengeanceUI&type=Date&theme=dark&legend=top-left"
+      srcset="https://api.star-history.com/svg?repos=Ashutoshx11/VengeanceUI&type=Date&theme=dark&legend=top-left"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://api.star-history.com/svg?repos=Ashutoshx7/VengeanceUI&type=Date&legend=top-left"
+      srcset="https://api.star-history.com/svg?repos=Ashutoshx11/VengeanceUI&type=Date&legend=top-left"
     />
     <img
       alt="Star History Chart"
-      src="https://api.star-history.com/svg?repos=Ashutoshx7/VengeanceUI&type=Date&legend=top-left"
+      src="https://api.star-history.com/svg?repos=Ashutoshx11/VengeanceUI&type=Date&legend=top-left"
     />
   </picture>
 </a>
@@ -177,5 +177,5 @@ Maintainers: [set up Stripe sponsorship checkout](docs/stripe-sponsorship.md) be
 VengeanceUI is released under the [MIT License](LICENSE).
 
 <p align="center">
-  <strong>Built by <a href="https://github.com/Ashutoshx7">Ashutosh</a></strong>
+  <strong>Built by <a href="https://github.com/Ashutoshx11">Ashutosh</a></strong>
 </p>
