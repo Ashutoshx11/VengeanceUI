@@ -91,7 +91,7 @@ const DEFAULT_FEATURES: MegaMenuItem[] = [
   {
     title: "Open source",
     description: "A practical design system built for the wider frontend community.",
-    href: "https://github.com/Ashutoshx7/VengeanceUI",
+    href: "https://github.com/Ashutoshx11/VengeanceUI",
     icon: ShieldCheck,
   },
 ];
@@ -131,7 +131,7 @@ const DEFAULT_RESOURCE_GROUPS: MegaMenuResourceGroup[] = [
     links: [
       { title: "Documentation", href: "/docs", icon: FileText },
       { title: "Changelog", href: "/changelog", icon: Code2 },
-      { title: "GitHub", href: "https://github.com/Ashutoshx7/VengeanceUI", icon: GraduationCap },
+      { title: "GitHub", href: "https://github.com/Ashutoshx11/VengeanceUI", icon: GraduationCap },
     ],
   },
 ];

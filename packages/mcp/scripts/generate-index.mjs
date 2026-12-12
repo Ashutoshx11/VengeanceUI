@@ -160,7 +160,7 @@ function main() {
   const index = {
     generatedAt: new Date().toISOString(),
     registryBaseUrl:
-      "https://raw.githubusercontent.com/Ashutoshx7/VengeanceUI/main/public/r",
+      "https://raw.githubusercontent.com/Ashutoshx11/VengeanceUI/main/public/r",
     categories: categories.map((c) => ({
       name: c.name,
       count: c.items.length,

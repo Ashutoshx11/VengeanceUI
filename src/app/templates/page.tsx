@@ -65,7 +65,7 @@ const portfolioTemplates: PortfolioTemplate[] = [
         stats: ["Experience", "Projects", "Blog"],
         tags: ["Next.js", "TypeScript", "Tailwind CSS", "Motion"],
         liveUrl: "https://portfolio-v2-koxw.vercel.app/projects/vengenceui",
-        githubUrl: "https://github.com/Ashutoshx7/Portfolio-v2-",
+        githubUrl: "https://github.com/Ashutoshx11/Portfolio-v2-",
         screenshots: [
             {
                 src: "/templates/portfolio-v2-home-tall.png",
@@ -97,7 +97,7 @@ const portfolioTemplates: PortfolioTemplate[] = [
         stats: ["Projects", "Proof", "Contact"],
         tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
         liveUrl: "https://portfoliov1-bice-iota.vercel.app/",
-        githubUrl: "https://github.com/Ashutoshx7/Portfoliov1",
+        githubUrl: "https://github.com/Ashutoshx11/Portfoliov1",
         screenshots: [
             {
                 src: "/templates/portfolio-v1-wide.png",
