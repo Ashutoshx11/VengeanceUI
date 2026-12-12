@@ -98,7 +98,7 @@ export function CLICommand({ componentName, className }: CLICommandProps) {
                                 key={pm}
                                 onClick={() => setActiveTab(pm)}
                                 className={cn(
-                                    "relative flex items-center gap-2 px-3 py-1 text-sm font-medium rounded-none transition-colors select-none z-10",
+                                    "relative flex items-center gap-2 px-2 py-1 text-sm sm:px-3 font-medium rounded-none transition-colors select-none z-10",
                                     isActive
                                         ? "text-neutral-900 dark:text-white"
                                         : "text-neutral-400 dark:text-neutral-500 hover:text-neutral-600 dark:hover:text-neutral-300"
@@ -111,7 +111,8 @@ export function CLICommand({ componentName, className }: CLICommandProps) {
                                         transition={{ type: "spring", stiffness: 300, damping: 30 }}
                                     />
                                 )}
-                                {packageManagerConfig[pm].icon}
+                                {/* Phones have no room for the logos next to the copy button. */}
+                                <span className="hidden sm:block">{packageManagerConfig[pm].icon}</span>
                                 <span>{packageManagerConfig[pm].label}</span>
                             </button>
                         );
