@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-message",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/message-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface MessageIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"unread\" opens the corner for a dot, \"typing\" shows three pulsing dots. */\n  state?: \"idle\" | \"unread\" | \"typing\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function MessageIcon({ state = \"idle\", size = 24, label, className, ...props }: MessageIconProps) {\n  const unread = state === \"unread\";\n  const typing = state === \"typing\";\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      {/* The line ends at the top right corner, so it can pull back to make room for the dot. */}\n      <path\n        d=\"M22 9v8a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ strokeDashoffset: unread ? 0.17 : 0 }}\n      />\n      <circle\n        cx=\"20\"\n        cy=\"4.5\"\n        r=\"3\"\n        fill=\"currentColor\"\n        stroke=\"none\"\n        className={MOTION}\n        style={{ transformOrigin: \"20px 4.5px\", opacity: unread ? 1 : 0, transform: unread ? \"scale(1)\" : \"scale(0)\" }}\n      />\n      {[8, 12, 16].map((x, index) => (\n        <g key={x} className={MOTION} style={{ opacity: typing ? 1 : 0 }}>\n          <path\n            d={`M${x} 11h.01`}\n            strokeWidth={2}\n            className=\"animate-pulse\"\n            style={{\n              animationDuration: \"1.2s\",\n              animationDelay: `${index * 200}ms`,\n              animationPlayState: typing ? \"running\" : \"paused\",\n            }}\n          />\n        </g>\n      ))}\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/message-icon.tsx"
+    }
+  ]
+}

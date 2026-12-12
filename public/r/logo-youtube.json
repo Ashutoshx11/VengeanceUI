@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "logo-youtube",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/youtube-logo.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Drawing from Simple Icons (CC0): https://simpleicons.org\n// YouTube is a trademark of its owner, so check the brand rules first: https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors\n// Brand color: #FF0000\n\n/** Presses in like a play button. */\nexport interface YoutubeLogoProps extends React.ComponentProps<\"svg\"> {\n  /** Holds the moved pose. Otherwise the logo moves while a parent with the `group` class is hovered or focused. */\n  active?: boolean;\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the logo is hidden from screen readers. */\n  label?: string;\n}\n\n// Every moving part below multiplies by --move: 0 at rest, 1 while the logo is active.\nconst FOLLOW = \"[--move:0] group-hover:[--move:1] group-focus-visible:[--move:1]\";\nconst MOTION =\n  \"transition-transform duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\n// One-shot motion without keyframes: the value only changes by a thousandth, and the easing multiplies that on the way.\n// The time is also tied to --move, so nothing plays when the pointer leaves.\nconst PRESS = {\n  transitionDuration: \"calc(var(--move) * 450ms)\",\n  transitionTimingFunction: \"linear(0, -28, -74, -118, -149, -160, -151, -127, -94, -58, -27, -7, 1)\",\n};\n\nexport function YoutubeLogo({ active = false, size = 24, label, className, ...props }: YoutubeLogoProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"currentColor\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-active={active}\n      className={cn(\"overflow-visible\", active ? \"[--move:1]\" : FOLLOW, className)}\n      {...props}\n    >\n      {/* Solid logos look bigger than line icons, so this one sits a little inside the frame. */}\n      <g transform=\"translate(1.8 1.8) scale(0.85)\">\n        <path\n          d=\"M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z\"\n          className={MOTION}\n          style={{ transformOrigin: \"12px 12px\", transform: \"scale(calc(1 + var(--move) * 0.001))\", ...PRESS }}\n        />\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/youtube-logo.tsx"
+    }
+  ]
+}

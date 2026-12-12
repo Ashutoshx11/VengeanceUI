@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-plus",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/plus-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface PlusIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"minus\" turns the upright line flat, \"close\" turns the whole plus into an X. */\n  state?: \"plus\" | \"minus\" | \"close\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function PlusIcon({ state = \"plus\", size = 24, label, className, ...props }: PlusIconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <g\n        className={MOTION}\n        style={{ transformOrigin: \"12px 12px\", transform: state === \"close\" ? \"rotate(45deg)\" : \"rotate(0deg)\" }}\n      >\n        <path d=\"M5 12h14\" />\n        <path\n          d=\"M12 5v14\"\n          className={MOTION}\n          style={{\n            transformOrigin: \"12px 12px\",\n            opacity: state === \"minus\" ? 0 : 1,\n            transform: state === \"minus\" ? \"rotate(90deg)\" : \"rotate(0deg)\",\n          }}\n        />\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/plus-icon.tsx"
+    }
+  ]
+}

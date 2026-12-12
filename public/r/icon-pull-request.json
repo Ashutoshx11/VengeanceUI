@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-pull-request",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/pull-request-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface PullRequestIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"merged\" bends the branch back into the trunk, \"closed\" cuts it off with a cross. */\n  state?: \"open\" | \"merged\" | \"closed\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function PullRequestIcon({ state = \"open\", size = 24, label, className, ...props }: PullRequestIconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <circle cx=\"6\" cy=\"6\" r=\"3\" />\n      <circle cx=\"18\" cy=\"18\" r=\"3\" />\n      <path d=\"M6 9v12\" />\n      {/* Starts at the lower dot, so closing can leave just a stub above it. */}\n      <path\n        d=\"M18 15V8a2 2 0 0 0-2-2h-3\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ opacity: state === \"merged\" ? 0 : 1, strokeDashoffset: { open: 0, merged: 1, closed: 0.74 }[state] }}\n      />\n      <path\n        d=\"M6 9a9 9 0 0 0 9 9\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ opacity: state === \"merged\" ? 1 : 0, strokeDashoffset: state === \"merged\" ? 0 : 1, transitionDelay: state === \"merged\" ? \"60ms\" : \"0ms\" }}\n      />\n      <path\n        d=\"m15.5 3.5 5 5\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ opacity: state === \"closed\" ? 1 : 0, strokeDashoffset: state === \"closed\" ? 0 : 1, transitionDelay: state === \"closed\" ? \"60ms\" : \"0ms\" }}\n      />\n      <path\n        d=\"m20.5 3.5-5 5\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ opacity: state === \"closed\" ? 1 : 0, strokeDashoffset: state === \"closed\" ? 0 : 1, transitionDelay: state === \"closed\" ? \"110ms\" : \"0ms\" }}\n      />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/pull-request-icon.tsx"
+    }
+  ]
+}

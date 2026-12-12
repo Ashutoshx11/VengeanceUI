@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-chevron",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/chevron-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shape from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface ChevronIconProps extends React.ComponentProps<\"svg\"> {\n  /** Where the chevron points. Opposite directions fold through a flat line. */\n  direction?: \"down\" | \"up\" | \"left\" | \"right\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-transform duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\n// Each direction is a turn of the whole icon plus the way its two arms fold.\nconst POSES = {\n  down: { turn: 0, fold: 0 },\n  up: { turn: 0, fold: 90 },\n  right: { turn: -90, fold: 0 },\n  left: { turn: -90, fold: 90 },\n} as const;\n\nexport function ChevronIcon({ direction = \"down\", size = 24, label, className, ...props }: ChevronIconProps) {\n  const { turn, fold } = POSES[direction];\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-direction={direction}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <g className={MOTION} style={{ transformOrigin: \"12px 12px\", transform: `rotate(${turn}deg)` }}>\n        <path\n          d=\"m6 9 6 6\"\n          className={MOTION}\n          style={{ transformOrigin: \"9px 12px\", transform: `rotate(${-fold}deg)` }}\n        />\n        <path\n          d=\"m12 15 6-6\"\n          className={MOTION}\n          style={{ transformOrigin: \"15px 12px\", transform: `rotate(${fold}deg)` }}\n        />\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/chevron-icon.tsx"
+    }
+  ]
+}

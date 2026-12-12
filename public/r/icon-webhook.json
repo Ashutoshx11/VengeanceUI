@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-webhook",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/webhook-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\n/** Turns a little and comes back. */\nexport interface WebhookIconProps extends React.ComponentProps<\"svg\"> {\n  /** Holds the moved pose. Otherwise the icon moves while a parent with the `group` class is hovered or focused. */\n  active?: boolean;\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\n// Every moving part below multiplies by --move: 0 at rest, 1 while the icon is active.\nconst FOLLOW = \"[--move:0] group-hover:[--move:1] group-focus-visible:[--move:1]\";\nconst MOTION =\n  \"transition-transform duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\n// One-shot motion without keyframes: the value only changes by a thousandth, and the easing multiplies that on the way.\n// The time is also tied to --move, so nothing plays when the pointer leaves.\nconst TURN = {\n  transitionDuration: \"calc(var(--move) * 650ms)\",\n  transitionTimingFunction: \"linear(0, 35, 93, 148, 186, 200, 189, 159, 117, 72, 34, 9, 1)\",\n};\n\nexport function WebhookIcon({ active = false, size = 24, label, className, ...props }: WebhookIconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-active={active}\n      className={cn(\"overflow-visible\", active ? \"[--move:1]\" : FOLLOW, className)}\n      {...props}\n    >\n      <g\n        className={MOTION}\n        style={{\n          transformOrigin: \"12px 13.3px\",\n          transform: \"rotate(calc(var(--move) * 0.1deg))\",\n          ...TURN,\n        }}\n      >\n        <path d=\"M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2\" />\n        <path d=\"m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06\" />\n        <path d=\"m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8\" />\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/webhook-icon.tsx"
+    }
+  ]
+}

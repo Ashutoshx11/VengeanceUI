@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-expand",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/expand-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface ExpandIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"collapse\" slides both arrowheads inward while they fold to point the other way. */\n  state?: \"expand\" | \"collapse\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-transform duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function ExpandIcon({ state = \"expand\", size = 24, label, className, ...props }: ExpandIconProps) {\n  const collapse = state === \"collapse\";\n  const turn = (degrees: number) => `rotate(${collapse ? degrees : 0}deg)`;\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <path d=\"m21 3-7 7\" />\n      <path d=\"m3 21 7-7\" />\n      <g className={MOTION} style={{ transform: collapse ? \"translate(-7px, 7px)\" : \"translate(0px, 0px)\" }}>\n        <path d=\"M15 3h6\" className={MOTION} style={{ transformOrigin: \"21px 3px\", transform: turn(90) }} />\n        <path d=\"M21 3v6\" className={MOTION} style={{ transformOrigin: \"21px 3px\", transform: turn(-90) }} />\n      </g>\n      <g className={MOTION} style={{ transform: collapse ? \"translate(7px, -7px)\" : \"translate(0px, 0px)\" }}>\n        <path d=\"M9 21H3\" className={MOTION} style={{ transformOrigin: \"3px 21px\", transform: turn(90) }} />\n        <path d=\"M3 21v-6\" className={MOTION} style={{ transformOrigin: \"3px 21px\", transform: turn(-90) }} />\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/expand-icon.tsx"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-trophy",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/trophy-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\n/** Is lifted up with a small shake. */\nexport interface TrophyIconProps extends React.ComponentProps<\"svg\"> {\n  /** Holds the moved pose. Otherwise the icon moves while a parent with the `group` class is hovered or focused. */\n  active?: boolean;\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\n// Every moving part below multiplies by --move: 0 at rest, 1 while the icon is active.\nconst FOLLOW = \"[--move:0] group-hover:[--move:1] group-focus-visible:[--move:1]\";\nconst MOTION =\n  \"transition-transform duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\n// One-shot motion without keyframes: the value only changes by a thousandth, and the easing multiplies that on the way.\n// The time is also tied to --move, so nothing plays when the pointer leaves.\nconst SHAKE = {\n  transitionDuration: \"calc(var(--move) * 700ms)\",\n  transitionTimingFunction: \"linear(0, 19, 30, 32, 25, 13, 0, -11, -16, -16, -12, -6, 0, 4, 5, 4, 2, 0, 1)\",\n};\n\nexport function TrophyIcon({ active = false, size = 24, label, className, ...props }: TrophyIconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-active={active}\n      className={cn(\"overflow-visible\", active ? \"[--move:1]\" : FOLLOW, className)}\n      {...props}\n    >\n      <g className={MOTION} style={{ transform: \"translateY(calc(var(--move) * -1px))\" }}>\n        <g\n          className={MOTION}\n          style={{\n            transformOrigin: \"12px 22px\",\n            transform: \"rotate(calc(var(--move) * 0.1deg))\",\n            ...SHAKE,\n          }}\n        >\n          <path d=\"M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2\" />\n          <path d=\"M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2\" />\n          <path d=\"M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3\" />\n          <path d=\"M4 22h16\" />\n          <path d=\"M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z\" />\n          <path d=\"M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3\" />\n        </g>\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/trophy-icon.tsx"
+    }
+  ]
+}

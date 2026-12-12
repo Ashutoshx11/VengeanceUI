@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-fold",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/fold-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface FoldIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"folded\" points the chevrons apart, \"unfolded\" points them together. */\n  state?: \"folded\" | \"unfolded\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-transform duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function FoldIcon({ state = \"folded\", size = 24, label, className, ...props }: FoldIconProps) {\n  // Each arm turns around its own middle, so both chevrons pass through a flat line.\n  const arm = (d: string, transformOrigin: string, degrees: number) => (\n    <path\n      d={d}\n      className={MOTION}\n      style={{ transformOrigin, transform: `rotate(${state === \"unfolded\" ? degrees : 0}deg)` }}\n    />\n  );\n\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      {arm(\"m7 9 5-5\", \"9.5px 6.5px\", 90)}\n      {arm(\"m12 4 5 5\", \"14.5px 6.5px\", -90)}\n      {arm(\"m7 15 5 5\", \"9.5px 17.5px\", -90)}\n      {arm(\"m12 20 5-5\", \"14.5px 17.5px\", 90)}\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/fold-icon.tsx"
+    }
+  ]
+}

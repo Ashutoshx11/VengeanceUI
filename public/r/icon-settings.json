@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-settings",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/settings-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\n/** Turns by one tooth, so it lands looking the same. */\nexport interface SettingsIconProps extends React.ComponentProps<\"svg\"> {\n  /** Holds the moved pose. Otherwise the icon moves while a parent with the `group` class is hovered or focused. */\n  active?: boolean;\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\n// Every moving part below multiplies by --move: 0 at rest, 1 while the icon is active.\nconst FOLLOW = \"[--move:0] group-hover:[--move:1] group-focus-visible:[--move:1]\";\nconst MOTION =\n  \"transition-transform duration-[600ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function SettingsIcon({ active = false, size = 24, label, className, ...props }: SettingsIconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-active={active}\n      className={cn(\"overflow-visible\", active ? \"[--move:1]\" : FOLLOW, className)}\n      {...props}\n    >\n      <path\n        d=\"M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915\"\n        className={MOTION}\n        style={{ transformOrigin: \"12px 12px\", transform: \"rotate(calc(var(--move) * 60deg))\" }}\n      />\n      <circle cx=\"12\" cy=\"12\" r=\"3\" />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/settings-icon.tsx"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-align",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/align-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface AlignIconProps extends React.ComponentProps<\"svg\"> {\n  /** The lines of text slide to the side they line up with. */\n  state?: \"left\" | \"center\" | \"right\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-transform duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function AlignIcon({ state = \"left\", size = 24, label, className, ...props }: AlignIconProps) {\n  const steps = { left: 0, center: 1, right: 2 }[state];\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <path d=\"M3 5h18\" />\n      <path d=\"M3 12h12\" className={MOTION} style={{ transform: `translateX(${steps * 3}px)` }} />\n      <path d=\"M3 19h14\" className={MOTION} style={{ transform: `translateX(${steps * 2}px)` }} />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/align-icon.tsx"
+    }
+  ]
+}

@@ -1326,5 +1326,1820 @@
     "files": [
       "public/r/voice-testimonials.json"
     ]
+  },
+  {
+    "name": "icon-chevron",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-chevron.json"
+    ]
+  },
+  {
+    "name": "icon-copy",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-copy.json"
+    ]
+  },
+  {
+    "name": "icon-eye",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-eye.json"
+    ]
+  },
+  {
+    "name": "icon-swap",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-swap.json"
+    ]
+  },
+  {
+    "name": "icon-play",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-play.json"
+    ]
+  },
+  {
+    "name": "icon-status",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-status.json"
+    ]
+  },
+  {
+    "name": "icon-theme",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-theme.json"
+    ]
+  },
+  {
+    "name": "icon-arrow",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-arrow.json"
+    ]
+  },
+  {
+    "name": "icon-bell",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-bell.json"
+    ]
+  },
+  {
+    "name": "icon-download",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-download.json"
+    ]
+  },
+  {
+    "name": "icon-expand",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-expand.json"
+    ]
+  },
+  {
+    "name": "icon-fold",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-fold.json"
+    ]
+  },
+  {
+    "name": "icon-folder",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-folder.json"
+    ]
+  },
+  {
+    "name": "icon-heart",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-heart.json"
+    ]
+  },
+  {
+    "name": "icon-lock",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-lock.json"
+    ]
+  },
+  {
+    "name": "icon-menu",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-menu.json"
+    ]
+  },
+  {
+    "name": "icon-pin",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-pin.json"
+    ]
+  },
+  {
+    "name": "icon-plus",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-plus.json"
+    ]
+  },
+  {
+    "name": "icon-refresh",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-refresh.json"
+    ]
+  },
+  {
+    "name": "icon-sidebar",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-sidebar.json"
+    ]
+  },
+  {
+    "name": "icon-trash",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-trash.json"
+    ]
+  },
+  {
+    "name": "icons",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icons.json"
+    ]
+  },
+  {
+    "name": "icon-battery",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-battery.json"
+    ]
+  },
+  {
+    "name": "icon-bookmark",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-bookmark.json"
+    ]
+  },
+  {
+    "name": "icon-calendar",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-calendar.json"
+    ]
+  },
+  {
+    "name": "icon-checkbox",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-checkbox.json"
+    ]
+  },
+  {
+    "name": "icon-clock",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-clock.json"
+    ]
+  },
+  {
+    "name": "icon-cloud",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-cloud.json"
+    ]
+  },
+  {
+    "name": "icon-code",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-code.json"
+    ]
+  },
+  {
+    "name": "icon-edit",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-edit.json"
+    ]
+  },
+  {
+    "name": "icon-external-link",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-external-link.json"
+    ]
+  },
+  {
+    "name": "icon-globe",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-globe.json"
+    ]
+  },
+  {
+    "name": "icon-home",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-home.json"
+    ]
+  },
+  {
+    "name": "icon-layers",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-layers.json"
+    ]
+  },
+  {
+    "name": "icon-layout",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-layout.json"
+    ]
+  },
+  {
+    "name": "icon-link",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-link.json"
+    ]
+  },
+  {
+    "name": "icon-log-out",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-log-out.json"
+    ]
+  },
+  {
+    "name": "icon-mail",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-mail.json"
+    ]
+  },
+  {
+    "name": "icon-message",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-message.json"
+    ]
+  },
+  {
+    "name": "icon-mic",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-mic.json"
+    ]
+  },
+  {
+    "name": "icon-more",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-more.json"
+    ]
+  },
+  {
+    "name": "icon-phone",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-phone.json"
+    ]
+  },
+  {
+    "name": "icon-rocket",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-rocket.json"
+    ]
+  },
+  {
+    "name": "icon-search",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-search.json"
+    ]
+  },
+  {
+    "name": "icon-send",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-send.json"
+    ]
+  },
+  {
+    "name": "icon-settings",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-settings.json"
+    ]
+  },
+  {
+    "name": "icon-share",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-share.json"
+    ]
+  },
+  {
+    "name": "icon-shield",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-shield.json"
+    ]
+  },
+  {
+    "name": "icon-sliders",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-sliders.json"
+    ]
+  },
+  {
+    "name": "icon-sort",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-sort.json"
+    ]
+  },
+  {
+    "name": "icon-sparkles",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-sparkles.json"
+    ]
+  },
+  {
+    "name": "icon-star",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-star.json"
+    ]
+  },
+  {
+    "name": "icon-submit",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-submit.json"
+    ]
+  },
+  {
+    "name": "icon-terminal",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-terminal.json"
+    ]
+  },
+  {
+    "name": "icon-thumbs-up",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-thumbs-up.json"
+    ]
+  },
+  {
+    "name": "icon-toggle",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-toggle.json"
+    ]
+  },
+  {
+    "name": "icon-trending-up",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-trending-up.json"
+    ]
+  },
+  {
+    "name": "icon-upload",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-upload.json"
+    ]
+  },
+  {
+    "name": "icon-user",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-user.json"
+    ]
+  },
+  {
+    "name": "icon-video",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-video.json"
+    ]
+  },
+  {
+    "name": "icon-volume",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-volume.json"
+    ]
+  },
+  {
+    "name": "icon-wifi",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-wifi.json"
+    ]
+  },
+  {
+    "name": "icon-activity",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-activity.json"
+    ]
+  },
+  {
+    "name": "icon-alert",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-alert.json"
+    ]
+  },
+  {
+    "name": "icon-align",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-align.json"
+    ]
+  },
+  {
+    "name": "icon-archive",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-archive.json"
+    ]
+  },
+  {
+    "name": "icon-arrow-up-right",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-arrow-up-right.json"
+    ]
+  },
+  {
+    "name": "icon-book",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-book.json"
+    ]
+  },
+  {
+    "name": "icon-bot",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-bot.json"
+    ]
+  },
+  {
+    "name": "icon-bug",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-bug.json"
+    ]
+  },
+  {
+    "name": "icon-building",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-building.json"
+    ]
+  },
+  {
+    "name": "icon-camera",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-camera.json"
+    ]
+  },
+  {
+    "name": "icon-cart",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-cart.json"
+    ]
+  },
+  {
+    "name": "icon-chart",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-chart.json"
+    ]
+  },
+  {
+    "name": "icon-checks",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-checks.json"
+    ]
+  },
+  {
+    "name": "icon-credit-card",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-credit-card.json"
+    ]
+  },
+  {
+    "name": "icon-cursor",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-cursor.json"
+    ]
+  },
+  {
+    "name": "icon-database",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-database.json"
+    ]
+  },
+  {
+    "name": "icon-file",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-file.json"
+    ]
+  },
+  {
+    "name": "icon-filter",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-filter.json"
+    ]
+  },
+  {
+    "name": "icon-flag",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-flag.json"
+    ]
+  },
+  {
+    "name": "icon-flask",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-flask.json"
+    ]
+  },
+  {
+    "name": "icon-gauge",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-gauge.json"
+    ]
+  },
+  {
+    "name": "icon-gift",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-gift.json"
+    ]
+  },
+  {
+    "name": "icon-git-branch",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-git-branch.json"
+    ]
+  },
+  {
+    "name": "icon-grip",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-grip.json"
+    ]
+  },
+  {
+    "name": "icon-help",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-help.json"
+    ]
+  },
+  {
+    "name": "icon-history",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-history.json"
+    ]
+  },
+  {
+    "name": "icon-hourglass",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-hourglass.json"
+    ]
+  },
+  {
+    "name": "icon-image",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-image.json"
+    ]
+  },
+  {
+    "name": "icon-inbox",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-inbox.json"
+    ]
+  },
+  {
+    "name": "icon-info",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-info.json"
+    ]
+  },
+  {
+    "name": "icon-key",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-key.json"
+    ]
+  },
+  {
+    "name": "icon-life-buoy",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-life-buoy.json"
+    ]
+  },
+  {
+    "name": "icon-lightbulb",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-lightbulb.json"
+    ]
+  },
+  {
+    "name": "icon-list-checks",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-list-checks.json"
+    ]
+  },
+  {
+    "name": "icon-log-in",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-log-in.json"
+    ]
+  },
+  {
+    "name": "icon-map-pin",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-map-pin.json"
+    ]
+  },
+  {
+    "name": "icon-package",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-package.json"
+    ]
+  },
+  {
+    "name": "icon-palette",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-palette.json"
+    ]
+  },
+  {
+    "name": "icon-paperclip",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-paperclip.json"
+    ]
+  },
+  {
+    "name": "icon-paw",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-paw.json"
+    ]
+  },
+  {
+    "name": "icon-plug",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-plug.json"
+    ]
+  },
+  {
+    "name": "icon-printer",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-printer.json"
+    ]
+  },
+  {
+    "name": "icon-pull-request",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-pull-request.json"
+    ]
+  },
+  {
+    "name": "icon-repeat",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-repeat.json"
+    ]
+  },
+  {
+    "name": "icon-reset",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-reset.json"
+    ]
+  },
+  {
+    "name": "icon-save",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-save.json"
+    ]
+  },
+  {
+    "name": "icon-scan",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-scan.json"
+    ]
+  },
+  {
+    "name": "icon-server",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-server.json"
+    ]
+  },
+  {
+    "name": "icon-shuffle",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-shuffle.json"
+    ]
+  },
+  {
+    "name": "icon-smile",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-smile.json"
+    ]
+  },
+  {
+    "name": "icon-tag",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-tag.json"
+    ]
+  },
+  {
+    "name": "icon-thermometer",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-thermometer.json"
+    ]
+  },
+  {
+    "name": "icon-trophy",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-trophy.json"
+    ]
+  },
+  {
+    "name": "icon-truck",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-truck.json"
+    ]
+  },
+  {
+    "name": "icon-undo",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-undo.json"
+    ]
+  },
+  {
+    "name": "icon-users",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-users.json"
+    ]
+  },
+  {
+    "name": "icon-webhook",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-webhook.json"
+    ]
+  },
+  {
+    "name": "icon-wrench",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-wrench.json"
+    ]
+  },
+  {
+    "name": "icon-zap",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-zap.json"
+    ]
+  },
+  {
+    "name": "icon-zoom",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/icon-zoom.json"
+    ]
+  },
+  {
+    "name": "logo-android",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-android.json"
+    ]
+  },
+  {
+    "name": "logo-apple",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-apple.json"
+    ]
+  },
+  {
+    "name": "logo-bluesky",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-bluesky.json"
+    ]
+  },
+  {
+    "name": "logo-bun",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-bun.json"
+    ]
+  },
+  {
+    "name": "logo-claude",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-claude.json"
+    ]
+  },
+  {
+    "name": "logo-codeforces",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-codeforces.json"
+    ]
+  },
+  {
+    "name": "logo-discord",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-discord.json"
+    ]
+  },
+  {
+    "name": "logo-docker",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-docker.json"
+    ]
+  },
+  {
+    "name": "logo-facebook",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-facebook.json"
+    ]
+  },
+  {
+    "name": "logo-figma",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-figma.json"
+    ]
+  },
+  {
+    "name": "logo-gemini",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-gemini.json"
+    ]
+  },
+  {
+    "name": "logo-git",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-git.json"
+    ]
+  },
+  {
+    "name": "logo-github",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-github.json"
+    ]
+  },
+  {
+    "name": "logo-google",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-google.json"
+    ]
+  },
+  {
+    "name": "logo-instagram",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-instagram.json"
+    ]
+  },
+  {
+    "name": "logo-kofi",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-kofi.json"
+    ]
+  },
+  {
+    "name": "logo-leetcode",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-leetcode.json"
+    ]
+  },
+  {
+    "name": "logo-nextjs",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-nextjs.json"
+    ]
+  },
+  {
+    "name": "logo-notion",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-notion.json"
+    ]
+  },
+  {
+    "name": "logo-npm",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-npm.json"
+    ]
+  },
+  {
+    "name": "logo-perplexity",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-perplexity.json"
+    ]
+  },
+  {
+    "name": "logo-pinterest",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-pinterest.json"
+    ]
+  },
+  {
+    "name": "logo-postgresql",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-postgresql.json"
+    ]
+  },
+  {
+    "name": "logo-react",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-react.json"
+    ]
+  },
+  {
+    "name": "logo-reddit",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-reddit.json"
+    ]
+  },
+  {
+    "name": "logo-shadcn",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-shadcn.json"
+    ]
+  },
+  {
+    "name": "logo-shopify",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-shopify.json"
+    ]
+  },
+  {
+    "name": "logo-spotify",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-spotify.json"
+    ]
+  },
+  {
+    "name": "logo-stripe",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-stripe.json"
+    ]
+  },
+  {
+    "name": "logo-supabase",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-supabase.json"
+    ]
+  },
+  {
+    "name": "logo-tailwind",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-tailwind.json"
+    ]
+  },
+  {
+    "name": "logo-telegram",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-telegram.json"
+    ]
+  },
+  {
+    "name": "logo-threads",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-threads.json"
+    ]
+  },
+  {
+    "name": "logo-tiktok",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-tiktok.json"
+    ]
+  },
+  {
+    "name": "logo-twitch",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-twitch.json"
+    ]
+  },
+  {
+    "name": "logo-typescript",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-typescript.json"
+    ]
+  },
+  {
+    "name": "logo-upwork",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-upwork.json"
+    ]
+  },
+  {
+    "name": "logo-vercel",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-vercel.json"
+    ]
+  },
+  {
+    "name": "logo-whatsapp",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-whatsapp.json"
+    ]
+  },
+  {
+    "name": "logo-wordpress",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-wordpress.json"
+    ]
+  },
+  {
+    "name": "logo-x",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-x.json"
+    ]
+  },
+  {
+    "name": "logo-youtube",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logo-youtube.json"
+    ]
+  },
+  {
+    "name": "logos",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "type": "registry:ui",
+    "files": [
+      "public/r/logos.json"
+    ]
   }
 ]

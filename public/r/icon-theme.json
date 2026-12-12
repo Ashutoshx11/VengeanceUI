@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-theme",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/theme-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface ThemeIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"dark\" pulls the sun's rays in while the moon turns into place. */\n  state?: \"light\" | \"dark\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function ThemeIcon({ state = \"light\", size = 24, label, className, ...props }: ThemeIconProps) {\n  const dark = state === \"dark\";\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <path\n        d=\"M12 2v2M12 20v2m-7.07-17.07 1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41\"\n        className={MOTION}\n        style={{\n          transformOrigin: \"12px 12px\",\n          opacity: dark ? 0 : 1,\n          transform: dark ? \"rotate(45deg) scale(0.7)\" : \"rotate(0deg) scale(1)\",\n        }}\n      />\n      <circle\n        cx=\"12\"\n        cy=\"12\"\n        r=\"4\"\n        className={MOTION}\n        style={{ transformOrigin: \"12px 12px\", opacity: dark ? 0 : 1, transform: dark ? \"scale(1.3)\" : \"scale(1)\" }}\n      />\n      <path\n        d=\"M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401\"\n        className={MOTION}\n        style={{\n          transformOrigin: \"12px 12px\",\n          opacity: dark ? 1 : 0,\n          transform: dark ? \"rotate(0deg) scale(1)\" : \"rotate(-40deg) scale(0.7)\",\n        }}\n      />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/theme-icon.tsx"
+    }
+  ]
+}

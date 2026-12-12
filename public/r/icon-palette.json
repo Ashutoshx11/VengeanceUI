@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-palette",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/palette-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\n/** The dabs of paint swell in turn. */\nexport interface PaletteIconProps extends React.ComponentProps<\"svg\"> {\n  /** Holds the moved pose. Otherwise the icon moves while a parent with the `group` class is hovered or focused. */\n  active?: boolean;\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\n// Every moving part below multiplies by --move: 0 at rest, 1 while the icon is active.\nconst FOLLOW = \"[--move:0] group-hover:[--move:1] group-focus-visible:[--move:1]\";\nconst MOTION =\n  \"transition-transform duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nconst DABS = [\n  [6.5, 12.5],\n  [8.5, 7.5],\n  [13.5, 6.5],\n  [17.5, 10.5],\n] as const;\n\n// One-shot motion without keyframes: the value only changes by a thousandth, and the easing multiplies that on the way.\n// The time is also tied to --move, so nothing plays when the pointer leaves.\nconst SWELL = {\n  transitionDuration: \"calc(var(--move) * 450ms)\",\n  transitionTimingFunction: \"linear(0, 61, 162, 259, 326, 350, 331, 278, 205, 127, 60, 15, 1)\",\n};\n\nexport function PaletteIcon({ active = false, size = 24, label, className, ...props }: PaletteIconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-active={active}\n      className={cn(\"overflow-visible\", active ? \"[--move:1]\" : FOLLOW, className)}\n      {...props}\n    >\n      <path d=\"M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z\" />\n      {DABS.map(([cx, cy], index) => (\n        <circle\n          key={cx}\n          cx={cx}\n          cy={cy}\n          r=\".5\"\n          fill=\"currentColor\"\n          className={MOTION}\n          style={{\n            transformOrigin: `${cx}px ${cy}px`,\n            transform: \"scale(calc(1 + var(--move) * 0.001))\",\n            ...SWELL,\n            transitionDelay: `calc(var(--move) * ${index * 80}ms)`,\n          }}\n        />\n      ))}\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/palette-icon.tsx"
+    }
+  ]
+}

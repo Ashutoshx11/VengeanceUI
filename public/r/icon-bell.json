@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-bell",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/bell-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface BellIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"ringing\" swings the bell once and adds sound lines, \"muted\" draws a slash across it. */\n  state?: \"idle\" | \"ringing\" | \"muted\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\n// A fading swing, as multiples of the 0.1deg the bell turns. It needs no keyframes, and it ends upright.\nconst SWING =\n  \"linear(0, 41, 61, 54, 27, -7, -33, -42, -34, -14, 8, 23, 25, 18, 5, -6, -12, -11, -6, -1, 2, 3, 2, 1, 1)\";\n\nexport function BellIcon({ state = \"idle\", size = 24, label, className, ...props }: BellIconProps) {\n  const ringing = state === \"ringing\";\n  const muted = state === \"muted\";\n\n  const wave = (d: string) => (\n    <path\n      d={d}\n      pathLength={1}\n      strokeDasharray={1}\n      className={MOTION}\n      style={{ opacity: ringing ? 1 : 0, strokeDashoffset: ringing ? 0 : 1, transitionDelay: ringing ? \"80ms\" : \"0ms\" }}\n    />\n  );\n\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      {wave(\"M4 2C2.8 3.7 2 5.7 2 8\")}\n      {wave(\"M20 2c1.2 1.7 2 3.7 2 6\")}\n      <g\n        className={MOTION}\n        style={{\n          transformOrigin: \"12px 2px\",\n          transform: ringing ? \"rotate(0.1deg)\" : \"rotate(0deg)\",\n          ...(ringing && { transitionDuration: \"800ms\", transitionTimingFunction: SWING }),\n        }}\n      >\n        <path d=\"M10.268 21a2 2 0 0 0 3.464 0\" />\n        {/* The broken outline waits under the full one, so fading the full one opens the gap. */}\n        <g style={{ visibility: muted ? \"visible\" : \"hidden\", transition: muted ? \"none\" : \"visibility 0s linear 250ms\" }}>\n          <path d=\"M17 17H4a1 1 0 0 1-.74-1.673C4.59 13.956 6 12.499 6 8a6 6 0 0 1 .258-1.742\" />\n          <path d=\"M8.668 3.01A6 6 0 0 1 18 8c0 2.687.77 4.653 1.707 6.05\" />\n        </g>\n        <path\n          d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\"\n          className={MOTION}\n          style={{ opacity: muted ? 0 : 1 }}\n        />\n      </g>\n      <path\n        d=\"m2 2 20 20\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ opacity: muted ? 1 : 0, strokeDashoffset: muted ? 0 : 1 }}\n      />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/bell-icon.tsx"
+    }
+  ]
+}

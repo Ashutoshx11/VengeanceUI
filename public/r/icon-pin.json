@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-pin",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/pin-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface PinIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"unpinned\" draws a slash across the pin and opens a gap around it. */\n  state?: \"pinned\" | \"unpinned\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function PinIcon({ state = \"pinned\", size = 24, label, className, ...props }: PinIconProps) {\n  const unpinned = state === \"unpinned\";\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <path d=\"M12 17v5\" />\n      {/* The broken outline waits under the full one, so fading the full one opens the gap. */}\n      <g style={{ visibility: unpinned ? \"visible\" : \"hidden\", transition: unpinned ? \"none\" : \"visibility 0s linear 250ms\" }}>\n        <path d=\"M15 9.34V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H7.89\" />\n        <path d=\"M9 9v1.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h11\" />\n      </g>\n      <path\n        d=\"M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z\"\n        className={MOTION}\n        style={{ opacity: unpinned ? 0 : 1 }}\n      />\n      <path\n        d=\"m2 2 20 20\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ opacity: unpinned ? 1 : 0, strokeDashoffset: unpinned ? 0 : 1 }}\n      />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/pin-icon.tsx"
+    }
+  ]
+}

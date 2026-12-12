@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-calendar",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/calendar-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface CalendarIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"booked\" draws a check while the rings dip. */\n  state?: \"idle\" | \"booked\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\n// Down and back up, as multiples of the 0.001px the rings move. It needs no keyframes.\nconst DIP = \"linear(0, 540, 900, 900, 660, 300, 1)\";\n\nexport function CalendarIcon({ state = \"idle\", size = 24, label, className, ...props }: CalendarIconProps) {\n  const booked = state === \"booked\";\n  const rings = {\n    transform: booked ? \"translateY(0.001px)\" : \"translateY(0px)\",\n    ...(booked && { transitionTimingFunction: DIP }),\n  };\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <path d=\"M8 2v3\" className={MOTION} style={rings} />\n      <path d=\"M16 2v3\" className={MOTION} style={rings} />\n      <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" />\n      <path d=\"M3 9h18\" />\n      <path\n        d=\"m9 15 2 2 4-4\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ opacity: booked ? 1 : 0, strokeDashoffset: booked ? 0 : 1, transitionDelay: booked ? \"40ms\" : \"0ms\" }}\n      />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/calendar-icon.tsx"
+    }
+  ]
+}

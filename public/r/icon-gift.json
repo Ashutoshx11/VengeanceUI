@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-gift",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/gift-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\n/** The lid lifts and settles back on the box. */\nexport interface GiftIconProps extends React.ComponentProps<\"svg\"> {\n  /** Holds the moved pose. Otherwise the icon moves while a parent with the `group` class is hovered or focused. */\n  active?: boolean;\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\n// Every moving part below multiplies by --move: 0 at rest, 1 while the icon is active.\nconst FOLLOW = \"[--move:0] group-hover:[--move:1] group-focus-visible:[--move:1]\";\nconst MOTION =\n  \"transition-transform duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\n// One-shot motion without keyframes: the value only changes by a thousandth, and the easing multiplies that on the way.\n// The time is also tied to --move, so nothing plays when the pointer leaves.\nconst JUMP = {\n  transitionDuration: \"calc(var(--move) * 500ms)\",\n  transitionTimingFunction: \"linear(0, 244, 649, 1037, 1303, 1400, 1325, 1112, 818, 507, 239, 62, 1)\",\n};\n\nexport function GiftIcon({ active = false, size = 24, label, className, ...props }: GiftIconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-active={active}\n      className={cn(\"overflow-visible\", active ? \"[--move:1]\" : FOLLOW, className)}\n      {...props}\n    >\n      <path d=\"M12 11v10\" />\n      <path d=\"M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8\" />\n      <g\n        className={MOTION}\n        style={{\n          transformOrigin: \"12px 9px\",\n          transform: \"translateY(calc(var(--move) * -0.001px)) rotate(calc(var(--move) * 0.003deg))\",\n          ...JUMP,\n        }}\n      >\n        <rect x=\"3\" y=\"7\" width=\"18\" height=\"4\" rx=\"1\" />\n        <path d=\"M12 7v4\" />\n        <path d=\"M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5\" />\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/gift-icon.tsx"
+    }
+  ]
+}

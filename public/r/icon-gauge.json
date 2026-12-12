@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-gauge",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/gauge-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface GaugeIconProps extends React.ComponentProps<\"svg\"> {\n  /** Swings the needle to match the level. */\n  state?: \"low\" | \"medium\" | \"high\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-transform duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function GaugeIcon({ state = \"low\", size = 24, label, className, ...props }: GaugeIconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <path d=\"M3.34 19a10 10 0 1 1 17.32 0\" />\n      <path\n        d=\"m12 14 4-4\"\n        className={MOTION}\n        style={{\n          transformOrigin: \"12px 14px\",\n          transform: `rotate(${{ low: -90, medium: -45, high: 0 }[state]}deg)`,\n          // Overshoots a little, like a real needle.\n          transitionDuration: \"400ms\",\n          transitionTimingFunction: \"cubic-bezier(0.34, 1.15, 0.64, 1)\",\n        }}\n      />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/gauge-icon.tsx"
+    }
+  ]
+}

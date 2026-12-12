@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-submit",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/submit-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface SubmitIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"stop\" folds the arrow into a solid square, for a prompt box that is still answering. */\n  state?: \"send\" | \"stop\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function SubmitIcon({ state = \"send\", size = 24, label, className, ...props }: SubmitIconProps) {\n  const stop = state === \"stop\";\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <path\n        d=\"M12 19V5\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ opacity: stop ? 0 : 1, strokeDashoffset: stop ? 1 : 0 }}\n      />\n      <path\n        d=\"m5 12 7-7 7 7\"\n        className={MOTION}\n        style={{\n          transformOrigin: \"12px 12px\",\n          opacity: stop ? 0 : 1,\n          transform: stop ? \"translateY(2px) scale(0.8)\" : \"translateY(0px) scale(1)\",\n        }}\n      />\n      <rect\n        x=\"6\"\n        y=\"6\"\n        width=\"12\"\n        height=\"12\"\n        rx=\"2.5\"\n        fill=\"currentColor\"\n        stroke=\"none\"\n        className={MOTION}\n        style={{ transformOrigin: \"12px 12px\", opacity: stop ? 1 : 0, transform: stop ? \"scale(1)\" : \"scale(0.7)\" }}\n      />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/submit-icon.tsx"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-checks",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/checks-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface ChecksIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"delivered\" draws a second check behind the first, as in a chat. */\n  state?: \"sent\" | \"delivered\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function ChecksIcon({ state = \"sent\", size = 24, label, className, ...props }: ChecksIconProps) {\n  const delivered = state === \"delivered\";\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <path\n        d=\"M18 6 7 17l-5-5\"\n        className={MOTION}\n        style={{ transform: delivered ? \"translateX(0px)\" : \"translateX(2px)\" }}\n      />\n      <path\n        d=\"m13 16 1.5 1.5L22 10\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ opacity: delivered ? 1 : 0, strokeDashoffset: delivered ? 0 : 1, transitionDelay: delivered ? \"40ms\" : \"0ms\" }}\n      />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/checks-icon.tsx"
+    }
+  ]
+}

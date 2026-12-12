@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-wifi",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/wifi-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface WifiIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"weak\" dims the outer bars, \"off\" draws a slash across them. */\n  state?: \"strong\" | \"weak\" | \"off\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function WifiIcon({ state = \"strong\", size = 24, label, className, ...props }: WifiIconProps) {\n  const off = state === \"off\";\n  const bars = { strong: 1, weak: 0.25, off: 0 }[state];\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <path d=\"M12 20h.01\" strokeWidth={2} />\n      <path d=\"M8.5 16.429a5 5 0 0 1 7 0\" />\n      {/* The broken outline waits under the full one, so fading the full one opens the gap. */}\n      <g style={{ visibility: off ? \"visible\" : \"hidden\", transition: off ? \"none\" : \"visibility 0s linear 250ms\" }}>\n        <path d=\"M5 12.859a10 10 0 0 1 5.17-2.69\" />\n        <path d=\"M19 12.859a10 10 0 0 0-2.007-1.523\" />\n        <path d=\"M2 8.82a15 15 0 0 1 4.177-2.643\" />\n        <path d=\"M22 8.82a15 15 0 0 0-11.288-3.764\" />\n      </g>\n      <path d=\"M5 12.859a10 10 0 0 1 14 0\" className={MOTION} style={{ opacity: bars }} />\n      <path d=\"M2 8.82a15 15 0 0 1 20 0\" className={MOTION} style={{ opacity: bars }} />\n      <path\n        d=\"m2 2 20 20\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ opacity: off ? 1 : 0, strokeDashoffset: off ? 0 : 1 }}\n      />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/wifi-icon.tsx"
+    }
+  ]
+}

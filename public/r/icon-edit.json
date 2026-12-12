@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-edit",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/edit-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\n/** The pencil scribbles and the line under it draws again. */\nexport interface EditIconProps extends React.ComponentProps<\"svg\"> {\n  /** Holds the moved pose. Otherwise the icon moves while a parent with the `group` class is hovered or focused. */\n  active?: boolean;\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\n// Every moving part below multiplies by --move: 0 at rest, 1 while the icon is active.\nconst FOLLOW = \"[--move:0] group-hover:[--move:1] group-focus-visible:[--move:1]\";\nconst MOTION =\n  \"transition-[transform,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\n// One-shot motion without keyframes: the value only changes by a thousandth, and the easing multiplies that on the way.\n// The time is also tied to --move, so nothing plays when the pointer leaves.\nconst REDRAW = {\n  transitionDuration: \"calc(var(--move) * 650ms)\",\n  transitionTimingFunction: \"linear(0, 104, 278, 444, 558, 600, 568, 477, 351, 217, 103, 26, 1)\",\n};\nconst SCRIBBLE = {\n  transitionDuration: \"calc(var(--move) * 650ms)\",\n  transitionTimingFunction: \"linear(0, 19, 30, 32, 25, 13, 0, -11, -16, -16, -12, -6, 0, 4, 5, 4, 2, 0, 1)\",\n};\n\nexport function EditIcon({ active = false, size = 24, label, className, ...props }: EditIconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-active={active}\n      className={cn(\"overflow-visible\", active ? \"[--move:1]\" : FOLLOW, className)}\n      {...props}\n    >\n      <path\n        d=\"M13 21h8\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ strokeDashoffset: \"calc(var(--move) * 0.001px)\", ...REDRAW }}\n      />\n      <g className={MOTION} style={{ transformOrigin: \"4px 20px\", transform: \"rotate(calc(var(--move) * 0.1deg))\", ...SCRIBBLE }}>\n        <path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" />\n        <path d=\"m15 5 4 4\" />\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/edit-icon.tsx"
+    }
+  ]
+}

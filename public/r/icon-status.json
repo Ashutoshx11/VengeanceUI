@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-status",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/status-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface StatusIconProps extends React.ComponentProps<\"svg\"> {\n  /** One ring for every state: it opens into a spinner, then closes around a check or a cross. */\n  state?: \"idle\" | \"loading\" | \"success\" | \"error\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst DRAW =\n  \"transition-[opacity,stroke-dashoffset,stroke-dasharray] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function StatusIcon({ state = \"idle\", size = 24, label, className, ...props }: StatusIconProps) {\n  const loading = state === \"loading\";\n  // Into loading the rings trade places at once; out of it, after the spinner has closed.\n  const swap = loading ? \"none\" : \"visibility 0s linear 250ms\";\n\n  const mark = (d: string, shown: boolean, delay: number) => (\n    <path\n      d={d}\n      pathLength={1}\n      strokeDasharray={1}\n      className={DRAW}\n      style={{ opacity: shown ? 1 : 0, strokeDashoffset: shown ? 0 : 1, transitionDelay: shown ? `${delay}ms` : \"0ms\" }}\n    />\n  );\n\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      {/* The spinner pauses where it stopped and closes into a full ring. */}\n      <g\n        className={cn(\"animate-spin\", loading ? \"motion-reduce:animate-pulse\" : \"motion-reduce:animate-none\")}\n        style={{\n          transformOrigin: \"12px 12px\",\n          animationPlayState: loading ? \"running\" : \"paused\",\n          visibility: loading ? \"visible\" : \"hidden\",\n          transition: swap,\n        }}\n      >\n        <circle\n          cx=\"12\"\n          cy=\"12\"\n          r=\"10\"\n          pathLength={1}\n          className={DRAW}\n          style={{ strokeDasharray: loading ? \"0.7 0.3\" : \"1 0\" }}\n        />\n      </g>\n      {/* Then this still ring takes over. Browsers draw anything with an animation a little soft. */}\n      <circle cx=\"12\" cy=\"12\" r=\"10\" style={{ visibility: loading ? \"hidden\" : \"visible\", transition: swap }} />\n      {mark(\"m8 12 2.5 2.5L16 9\", state === \"success\", 80)}\n      {mark(\"m9 9 6 6\", state === \"error\", 80)}\n      {mark(\"m15 9-6 6\", state === \"error\", 140)}\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/status-icon.tsx"
+    }
+  ]
+}
