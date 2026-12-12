@@ -7,6 +7,7 @@ const lastModified = new Date("2026-06-14");
 const staticRoutes = [
   { path: "/", priority: 1, changeFrequency: "weekly" },
   { path: "/components", priority: 0.9, changeFrequency: "weekly" },
+  { path: "/icons", priority: 0.9, changeFrequency: "weekly" },
   { path: "/templates", priority: 0.8, changeFrequency: "monthly" },
   { path: "/docs/install-nextjs", priority: 0.8, changeFrequency: "monthly" },
   { path: "/docs/install-tailwind", priority: 0.8, changeFrequency: "monthly" },

@@ -2,7 +2,7 @@
 
 import { startTransition, useCallback, useEffect, useMemo, useState } from 'react'
 import { useRouter } from 'next/navigation'
-import { Code2, FileText, HeartHandshake, Home, LayoutGrid, Search, Sparkles } from 'lucide-react'
+import { Code2, FileText, HeartHandshake, Home, LayoutGrid, Search, Shapes, Sparkles } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import {
     CommandDialog,
@@ -15,6 +15,7 @@ import {
     CommandShortcut,
 } from '@/components/ui/command'
 import { COMPONENT_CATEGORIES } from '@/lib/components-catalog'
+import { ICONS, iconHref } from '@/lib/icons-catalog'
 import { cn } from '@/lib/utils'
 
 type PageLink = {
@@ -32,6 +33,13 @@ const PAGE_LINKS: PageLink[] = [
         description: 'Vengeance UI landing page and featured components.',
         section: 'Page',
         icon: Home,
+    },
+    {
+        title: 'Icons',
+        href: '/icons',
+        description: 'Animated icons that move when your state changes.',
+        section: 'Page',
+        icon: Shapes,
     },
     {
         title: 'Templates',
@@ -69,6 +77,14 @@ const PAGE_LINKS: PageLink[] = [
         icon: Code2,
     },
 ]
+
+// The default filter matches letters scattered anywhere, so "trash" found "Templates" first.
+// Here every word typed has to start a word in the entry.
+function matchWords(value: string, search: string) {
+    const words = value.toLowerCase().split(/[^a-z0-9]+/)
+    const typed = search.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean)
+    return typed.every((part) => words.some((word) => word.startsWith(part))) ? 1 : 0
+}
 
 export function NavbarCommandSearch({ onNavigate }: { onNavigate?: () => void }) {
     const router = useRouter()
@@ -124,6 +140,7 @@ export function NavbarCommandSearch({ onNavigate }: { onNavigate?: () => void })
             <CommandDialog
                 open={open}
                 onOpenChange={setOpen}
+                filter={matchWords}
                 title="Search documentation"
                 description="Search pages, components, blocks, and snippets."
                 className="max-w-2xl border border-foreground/10 bg-background/95 shadow-2xl backdrop-blur-xl">
@@ -182,6 +199,24 @@ export function NavbarCommandSearch({ onNavigate }: { onNavigate?: () => void })
                             </CommandGroup>
                         )
                     })}
+                    <CommandGroup heading="Icons">
+                        {ICONS.map((icon) => (
+                            <CommandItem
+                                key={icon.slug}
+                                value={`${icon.componentName} ${icon.keywords} icon`}
+                                onSelect={() => runCommand(iconHref(icon))}
+                                className="items-start gap-3 rounded-md">
+                                <span className="mt-0.5 flex size-8 shrink-0 items-center justify-center rounded-md border border-foreground/10 bg-foreground/[0.035]">
+                                    <Shapes className="size-4" />
+                                </span>
+                                <span className="min-w-0 flex-1">
+                                    <span className="block font-medium">{icon.componentName}</span>
+                                    <span className="block truncate text-xs text-muted-foreground">{icon.description}</span>
+                                </span>
+                                <CommandShortcut className="tracking-normal">Icons</CommandShortcut>
+                            </CommandItem>
+                        ))}
+                    </CommandGroup>
                 </CommandList>
             </CommandDialog>
         </>

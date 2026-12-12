@@ -7,6 +7,7 @@ import { GITHUB_REPO_URL } from "@/lib/github";
 const footerLinks = {
     Product: [
         { label: "Components", href: "/components" },
+        { label: "Icons", href: "/icons" },
         { label: "Blocks", href: "/blocks" },
         { label: "Showcase", href: "/showcase" },
         { label: "Changelog", href: "/changelog" },
