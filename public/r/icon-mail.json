@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-mail",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/mail-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface MailIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"open\" lifts the flap of the envelope. */\n  state?: \"closed\" | \"open\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function MailIcon({ state = \"closed\", size = 24, label, className, ...props }: MailIconProps) {\n  const open = state === \"open\";\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <path d=\"M2 10v8a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-8\" />\n      <path\n        d=\"M2 10V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4\"\n        className={MOTION}\n        style={{ transformOrigin: \"12px 10px\", opacity: open ? 0 : 1, transform: open ? \"scaleY(0.5)\" : \"scaleY(1)\" }}\n      />\n      <path\n        d=\"M2 10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0l8 6A2 2 0 0 1 22 10\"\n        className={MOTION}\n        style={{ transformOrigin: \"12px 10px\", opacity: open ? 1 : 0, transform: open ? \"scaleY(1)\" : \"scaleY(0.3)\" }}\n      />\n      <path\n        d=\"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7\"\n        className={MOTION}\n        style={{ transform: open ? \"translateY(3px)\" : \"translateY(0px)\" }}\n      />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/mail-icon.tsx"
+    }
+  ]
+}

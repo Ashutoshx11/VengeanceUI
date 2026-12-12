@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "logo-leetcode",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/leetcode-logo.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Drawing from Simple Icons (CC0): https://simpleicons.org\n// LeetCode is a trademark of its owner.\n// Brand color: #FFA116\n\n/** The dash is typed again. */\nexport interface LeetcodeLogoProps extends React.ComponentProps<\"svg\"> {\n  /** Holds the moved pose. Otherwise the logo moves while a parent with the `group` class is hovered or focused. */\n  active?: boolean;\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the logo is hidden from screen readers. */\n  label?: string;\n}\n\n// Every moving part below multiplies by --move: 0 at rest, 1 while the logo is active.\nconst FOLLOW = \"[--move:0] group-hover:[--move:1] group-focus-visible:[--move:1]\";\nconst MOTION =\n  \"transition-transform duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\n// One-shot motion without keyframes: the value only changes by a thousandth, and the easing multiplies that on the way.\n// The time is also tied to --move, so nothing plays when the pointer leaves.\nconst TYPE = {\n  transitionDuration: \"calc(var(--move) * 600ms)\",\n  transitionTimingFunction: \"linear(0, -157, -417, -666, -838, -900, -852, -715, -526, -326, -154, -40, 1)\",\n};\n\nexport function LeetcodeLogo({ active = false, size = 24, label, className, ...props }: LeetcodeLogoProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"currentColor\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-active={active}\n      className={cn(\"overflow-visible\", active ? \"[--move:1]\" : FOLLOW, className)}\n      {...props}\n    >\n      {/* Solid logos look bigger than line icons, so this one sits a little inside the frame. */}\n      <g transform=\"translate(1.8 1.8) scale(0.85)\">\n        <path d=\"M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0z\" />\n        <path\n          d=\"M10.617 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z\"\n          className={MOTION}\n          style={{\n            transformOrigin: \"9.2px 14.2px\",\n            transform: \"scaleX(calc(1 + var(--move) * 0.001))\",\n            ...TYPE,\n          }}\n        />\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/leetcode-logo.tsx"
+    }
+  ]
+}

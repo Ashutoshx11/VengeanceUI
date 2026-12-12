@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-toggle",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/toggle-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface ToggleIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"on\" slides the knob across and fills the track. */\n  state?: \"off\" | \"on\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function ToggleIcon({ state = \"off\", size = 24, label, className, ...props }: ToggleIconProps) {\n  const on = state === \"on\";\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"7\" />\n      <rect\n        x=\"2\"\n        y=\"5\"\n        width=\"20\"\n        height=\"14\"\n        rx=\"7\"\n        fill=\"currentColor\"\n        stroke=\"none\"\n        className={MOTION}\n        style={{ opacity: on ? 0.3 : 0 }}\n      />\n      <g className={MOTION} style={{ transform: on ? \"translateX(6px)\" : \"translateX(0px)\" }}>\n        <circle cx=\"9\" cy=\"12\" r=\"3\" />\n        <circle cx=\"9\" cy=\"12\" r=\"3\" fill=\"currentColor\" stroke=\"none\" className={MOTION} style={{ opacity: on ? 1 : 0 }} />\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/toggle-icon.tsx"
+    }
+  ]
+}

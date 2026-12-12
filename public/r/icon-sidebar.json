@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-sidebar",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/sidebar-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface SidebarIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"open\" slides the divider out and fills the panel. */\n  state?: \"open\" | \"closed\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function SidebarIcon({ state = \"open\", size = 24, label, className, ...props }: SidebarIconProps) {\n  const open = state === \"open\";\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <rect\n        x=\"3\"\n        y=\"3\"\n        width=\"6\"\n        height=\"18\"\n        rx=\"2\"\n        fill=\"currentColor\"\n        stroke=\"none\"\n        className={MOTION}\n        style={{ transformOrigin: \"3px 12px\", opacity: open ? 0.3 : 0, transform: open ? \"scaleX(1)\" : \"scaleX(0.6)\" }}\n      />\n      <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" />\n      <path d=\"M9 3v18\" className={MOTION} style={{ transform: open ? \"translateX(0px)\" : \"translateX(-2px)\" }} />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/sidebar-icon.tsx"
+    }
+  ]
+}

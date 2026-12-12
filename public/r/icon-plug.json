@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-plug",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/plug-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface PlugIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"disconnected\" pulls the two halves apart and shows the pins. */\n  state?: \"connected\" | \"disconnected\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function PlugIcon({ state = \"connected\", size = 24, label, className, ...props }: PlugIconProps) {\n  const apart = state === \"disconnected\";\n\n  const cable = (d: string) => (\n    <path\n      d={d}\n      pathLength={1}\n      strokeDasharray={1}\n      className={MOTION}\n      style={{ strokeDashoffset: apart ? 0.5 : 0 }}\n    />\n  );\n  const pin = (d: string) => (\n    <path\n      d={d}\n      pathLength={1}\n      strokeDasharray={1}\n      className={MOTION}\n      style={{ opacity: apart ? 1 : 0, strokeDashoffset: apart ? 0 : 1 }}\n    />\n  );\n\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      {cable(\"m2 22 6-6\")}\n      {cable(\"m22 2-6 6\")}\n      <g className={MOTION} style={{ transform: apart ? \"translate(0px, 0px)\" : \"translate(3px, -3px)\" }}>\n        <path d=\"M6.3 20.3a2.4 2.4 0 0 0 3.4 0L12 18l-6-6-2.3 2.3a2.4 2.4 0 0 0 0 3.4Z\" />\n        {pin(\"M7.5 13.5 10 11\")}\n        {pin(\"M10.5 16.5 13 14\")}\n      </g>\n      <g className={MOTION} style={{ transform: apart ? \"translate(0px, 0px)\" : \"translate(-3px, 3px)\" }}>\n        <path d=\"m18 12 2.3-2.3a2.4 2.4 0 0 0 0-3.4l-2.6-2.6a2.4 2.4 0 0 0-3.4 0L12 6\" />\n        {/* Once the halves meet, the other half already draws this edge. */}\n        <path d=\"m12 6 6 6\" className={MOTION} style={{ opacity: apart ? 1 : 0 }} />\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/plug-icon.tsx"
+    }
+  ]
+}

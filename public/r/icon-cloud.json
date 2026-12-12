@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-cloud",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/cloud-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface CloudIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"syncing\" spins a small ring inside the cloud, \"synced\" draws a check. */\n  state?: \"idle\" | \"syncing\" | \"synced\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function CloudIcon({ state = \"idle\", size = 24, label, className, ...props }: CloudIconProps) {\n  const syncing = state === \"syncing\";\n  const synced = state === \"synced\";\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z\" />\n      {/* Pausing keeps the spinner from jumping while it fades out. */}\n      <g className={MOTION} style={{ opacity: syncing ? 1 : 0 }}>\n        <path\n          d=\"M14.5 13.5a3 3 0 1 1-2.073-2.853\"\n          className=\"animate-spin motion-reduce:animate-pulse\"\n          style={{ transformOrigin: \"11.5px 13.5px\", animationPlayState: syncing ? \"running\" : \"paused\" }}\n        />\n      </g>\n      <path\n        d=\"m8.5 13.5 2 2 4-4\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ opacity: synced ? 1 : 0, strokeDashoffset: synced ? 0 : 1, transitionDelay: synced ? \"80ms\" : \"0ms\" }}\n      />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/cloud-icon.tsx"
+    }
+  ]
+}

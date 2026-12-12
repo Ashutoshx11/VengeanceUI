@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-lock",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/lock-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface LockIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"unlocked\" lifts the shackle and pulls its right leg out of the body. */\n  state?: \"locked\" | \"unlocked\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[transform,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function LockIcon({ state = \"locked\", size = 24, label, className, ...props }: LockIconProps) {\n  const unlocked = state === \"unlocked\";\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <rect x=\"3\" y=\"11\" width=\"18\" height=\"11\" rx=\"2\" />\n      <path\n        d=\"M7 11V7a5 5 0 0 1 10 0v4\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{\n          transform: unlocked ? \"translateY(-1px)\" : \"translateY(0px)\",\n          strokeDashoffset: unlocked ? 0.21 : 0,\n        }}\n      />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/lock-icon.tsx"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-smile",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/smile-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface SmileIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"neutral\" flattens the mouth, \"sad\" turns it down. */\n  state?: \"happy\" | \"neutral\" | \"sad\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function SmileIcon({ state = \"happy\", size = 24, label, className, ...props }: SmileIconProps) {\n  const mouth = (d: string, when: typeof state, flat: string) => (\n    <path\n      d={d}\n      className={MOTION}\n      style={{\n        transformOrigin: \"12px 15.5px\",\n        opacity: state === when ? 1 : 0,\n        transform: state === when ? \"scaleY(1)\" : flat,\n      }}\n    />\n  );\n\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <circle cx=\"12\" cy=\"12\" r=\"10\" />\n      <path d=\"M9 10V9\" />\n      <path d=\"M15 10V9\" />\n      {mouth(\"M16.472 15a6 6 0 0 1-8.943 0\", \"happy\", \"scaleY(0.2)\")}\n      {mouth(\"M8 15.5h8\", \"neutral\", \"scaleY(1)\")}\n      {mouth(\"M9 16a5 5 0 0 1 6 0\", \"sad\", \"scaleY(0.2)\")}\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/smile-icon.tsx"
+    }
+  ]
+}

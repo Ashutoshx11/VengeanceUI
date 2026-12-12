@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-link",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/link-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface LinkIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"unlinked\" pulls the two links apart with a small spark. */\n  state?: \"linked\" | \"unlinked\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function LinkIcon({ state = \"linked\", size = 24, label, className, ...props }: LinkIconProps) {\n  const unlinked = state === \"unlinked\";\n\n  // Each link lets go by pulling in the end that hooks through the other.\n  const half = (d: string) => (\n    <path\n      d={d}\n      pathLength={1}\n      strokeDasharray={1}\n      className={MOTION}\n      style={{ strokeDashoffset: unlinked ? -0.34 : 0 }}\n    />\n  );\n\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      {half(\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\")}\n      {half(\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\")}\n      {[\"M8 5V2\", \"M5 8H2\", \"M16 19v3\", \"M19 16h3\"].map((d) => (\n        <path\n          key={d}\n          d={d}\n          pathLength={1}\n          strokeDasharray={1}\n          className={MOTION}\n          style={{ opacity: unlinked ? 1 : 0, strokeDashoffset: unlinked ? 0 : 1 }}\n        />\n      ))}\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/link-icon.tsx"
+    }
+  ]
+}

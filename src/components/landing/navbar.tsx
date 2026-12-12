@@ -162,6 +162,7 @@ export const Navbar = memo(function Navbar() {
 
     // Pre-compute active states to avoid recalculating in render
     const activeStates = useMemo(() => ({
+        icons: isActive('/icons'),
         templates: isActive('/templates'),
         docs: isActive('/docs'),
         sponsors: isActive('/sponsors'),
@@ -185,6 +186,20 @@ export const Navbar = memo(function Navbar() {
                             <NavbarCommandSearch />
 
                             <div className="flex items-center gap-1">
+                                <Button
+                                    asChild
+                                    size="sm"
+                                    variant="ghost"
+                                    className={cn('text-foreground/75 rounded-full', activeStates.icons && 'text-foreground')}>
+                                    <Link
+                                        href="/icons"
+                                        prefetch={true}
+                                        className="text-sm!"
+                                        aria-current={activeStates.icons ? 'page' : undefined}>
+                                        Icons
+                                    </Link>
+                                </Button>
+
                                 <Button
                                     asChild
                                     size="sm"
@@ -267,6 +282,18 @@ export const Navbar = memo(function Navbar() {
                             </div>
 
                             <div className="flex flex-col gap-1 border-t border-neutral-200/60 dark:border-zinc-800/60 pt-3">
+                                <Button
+                                    asChild
+                                    size="sm"
+                                    variant="ghost"
+                                    className={cn('justify-start text-sm font-medium', activeStates.icons && 'bg-accent')}>
+                                    <Link
+                                        href="/icons"
+                                        onClick={closeMenu}
+                                        aria-current={activeStates.icons ? 'page' : undefined}>
+                                        Icons
+                                    </Link>
+                                </Button>
                                 <Button
                                     asChild
                                     size="sm"

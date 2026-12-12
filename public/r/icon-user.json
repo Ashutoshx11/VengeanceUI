@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-user",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/user-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface UserIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"added\" turns the plus into a check. */\n  state?: \"add\" | \"added\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function UserIcon({ state = \"add\", size = 24, label, className, ...props }: UserIconProps) {\n  const added = state === \"added\";\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <path d=\"M2 21a8 8 0 0 1 13.292-6\" />\n      <circle cx=\"10\" cy=\"8\" r=\"5\" />\n      <path\n        d=\"M19 16v6M22 19h-6\"\n        className={MOTION}\n        style={{\n          transformOrigin: \"19px 19px\",\n          opacity: added ? 0 : 1,\n          transform: added ? \"rotate(45deg) scale(0.6)\" : \"rotate(0deg) scale(1)\",\n        }}\n      />\n      <path\n        d=\"m16 19 2 2 4-4\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ opacity: added ? 1 : 0, strokeDashoffset: added ? 0 : 1, transitionDelay: added ? \"60ms\" : \"0ms\" }}\n      />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/user-icon.tsx"
+    }
+  ]
+}

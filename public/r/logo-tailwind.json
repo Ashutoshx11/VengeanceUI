@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "logo-tailwind",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/tailwind-logo.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Drawing from Simple Icons (CC0): https://simpleicons.org\n// Tailwind CSS is a trademark of its owner, so check the brand rules first: https://tailwindcss.com/brand\n// Brand color: #06B6D4\n\n/** The two waves roll past each other. */\nexport interface TailwindLogoProps extends React.ComponentProps<\"svg\"> {\n  /** Holds the moved pose. Otherwise the logo moves while a parent with the `group` class is hovered or focused. */\n  active?: boolean;\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the logo is hidden from screen readers. */\n  label?: string;\n}\n\n// Every moving part below multiplies by --move: 0 at rest, 1 while the logo is active.\nconst FOLLOW = \"[--move:0] group-hover:[--move:1] group-focus-visible:[--move:1]\";\nconst MOTION =\n  \"transition-transform duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\n// One-shot motion without keyframes: the value only changes by a thousandth, and the easing multiplies that on the way.\n// The time is also tied to --move, so nothing plays when the pointer leaves.\nconst ROLL = {\n  transitionDuration: \"calc(var(--move) * 800ms)\",\n  transitionTimingFunction: \"linear(0, 174, 464, 741, 931, 1000, 946, 795, 584, 362, 171, 44, 1)\",\n};\n\nexport function TailwindLogo({ active = false, size = 24, label, className, ...props }: TailwindLogoProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"currentColor\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-active={active}\n      className={cn(\"overflow-visible\", active ? \"[--move:1]\" : FOLLOW, className)}\n      {...props}\n    >\n      {/* Solid logos look bigger than line icons, so this one sits a little inside the frame. */}\n      <g transform=\"translate(1.8 1.8) scale(0.85)\">\n        <path\n          d=\"M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z\"\n          className={MOTION}\n          style={{ transform: \"translateX(calc(var(--move) * 0.0026px))\", ...ROLL }}\n        />\n        <path\n          d=\"M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z\"\n          className={MOTION}\n          style={{ transform: \"translateX(calc(var(--move) * -0.0026px))\", ...ROLL }}\n        />\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/tailwind-logo.tsx"
+    }
+  ]
+}

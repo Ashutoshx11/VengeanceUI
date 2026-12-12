@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "logo-shadcn",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/shadcn-logo.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Drawing from Simple Icons (CC0): https://simpleicons.org\n// shadcn/ui is a trademark of its owner.\n// Brand color: #000000\n\n/** The two lines slide past each other. */\nexport interface ShadcnLogoProps extends React.ComponentProps<\"svg\"> {\n  /** Holds the moved pose. Otherwise the logo moves while a parent with the `group` class is hovered or focused. */\n  active?: boolean;\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the logo is hidden from screen readers. */\n  label?: string;\n}\n\n// Every moving part below multiplies by --move: 0 at rest, 1 while the logo is active.\nconst FOLLOW = \"[--move:0] group-hover:[--move:1] group-focus-visible:[--move:1]\";\nconst MOTION =\n  \"transition-transform duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\n// One-shot motion without keyframes: the value only changes by a thousandth, and the easing multiplies that on the way.\n// The time is also tied to --move, so nothing plays when the pointer leaves.\nconst SLIDE = {\n  transitionDuration: \"calc(var(--move) * 750ms)\",\n  transitionTimingFunction: \"linear(0, 174, 464, 741, 931, 1000, 946, 795, 584, 362, 171, 44, 1)\",\n};\n\nexport function ShadcnLogo({ active = false, size = 24, label, className, ...props }: ShadcnLogoProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"currentColor\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-active={active}\n      className={cn(\"overflow-visible\", active ? \"[--move:1]\" : FOLLOW, className)}\n      {...props}\n    >\n      {/* Solid logos look bigger than line icons, so this one sits a little inside the frame. */}\n      <g transform=\"translate(1.8 1.8) scale(0.85)\">\n        <path\n          d=\"M22.219 11.784 11.784 22.219c-.407.407-.407 1.068 0 1.476.407.407 1.068.407 1.476 0L23.695 13.26c.407-.408.407-1.069 0-1.476-.408-.407-1.069-.407-1.476 0Z\"\n          className={MOTION}\n          style={{\n            transform: \"translate(calc(var(--move) * -0.0028px), calc(var(--move) * 0.0028px))\",\n            ...SLIDE,\n          }}\n        />\n        <path\n          d=\"M20.132.305.305 20.132c-.407.407-.407 1.068 0 1.476.408.407 1.069.407 1.476 0L21.608 1.781c.407-.407.407-1.068 0-1.476-.408-.407-1.069-.407-1.476 0Z\"\n          className={MOTION}\n          style={{\n            transform: \"translate(calc(var(--move) * 0.0028px), calc(var(--move) * -0.0028px))\",\n            ...SLIDE,\n          }}\n        />\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/shadcn-logo.tsx"
+    }
+  ]
+}

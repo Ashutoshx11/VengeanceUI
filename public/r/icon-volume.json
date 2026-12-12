@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-volume",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/volume-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface VolumeIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"low\" drops the outer wave, \"muted\" swaps both waves for a cross. */\n  state?: \"high\" | \"low\" | \"muted\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function VolumeIcon({ state = \"high\", size = 24, label, className, ...props }: VolumeIconProps) {\n  const muted = state === \"muted\";\n\n  // The waves fall back into the speaker.\n  const wave = (d: string, shown: boolean) => (\n    <path\n      d={d}\n      className={MOTION}\n      style={{ transformOrigin: \"11px 12px\", opacity: shown ? 1 : 0, transform: shown ? \"scale(1)\" : \"scale(0.8)\" }}\n    />\n  );\n  const cross = (d: string, delay: number) => (\n    <path\n      d={d}\n      pathLength={1}\n      strokeDasharray={1}\n      className={MOTION}\n      style={{ opacity: muted ? 1 : 0, strokeDashoffset: muted ? 0 : 1, transitionDelay: muted ? `${delay}ms` : \"0ms\" }}\n    />\n  );\n\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" />\n      {wave(\"M16 9a5 5 0 0 1 0 6\", state !== \"muted\")}\n      {wave(\"M19.364 18.364a9 9 0 0 0 0-12.728\", state === \"high\")}\n      {cross(\"m16.5 9.5 5 5\", 60)}\n      {cross(\"m21.5 9.5-5 5\", 110)}\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/volume-icon.tsx"
+    }
+  ]
+}

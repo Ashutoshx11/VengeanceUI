@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-package",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/package-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\n/** Hops while its tape is stuck down again. */\nexport interface PackageIconProps extends React.ComponentProps<\"svg\"> {\n  /** Holds the moved pose. Otherwise the icon moves while a parent with the `group` class is hovered or focused. */\n  active?: boolean;\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\n// Every moving part below multiplies by --move: 0 at rest, 1 while the icon is active.\nconst FOLLOW = \"[--move:0] group-hover:[--move:1] group-focus-visible:[--move:1]\";\nconst MOTION =\n  \"transition-[transform,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\n// One-shot motion without keyframes: the value only changes by a thousandth, and the easing multiplies that on the way.\n// The time is also tied to --move, so nothing plays when the pointer leaves.\nconst REDRAW = {\n  transitionDuration: \"calc(var(--move) * 650ms)\",\n  transitionTimingFunction: \"linear(0, 78, 209, 333, 419, 450, 426, 358, 263, 163, 77, 20, 1)\",\n};\nconst HOP = {\n  transitionDuration: \"calc(var(--move) * 550ms)\",\n  transitionTimingFunction: \"linear(0, 139, 371, 592, 745, 800, 757, 636, 468, 290, 137, 35, 1)\",\n};\n\nexport function PackageIcon({ active = false, size = 24, label, className, ...props }: PackageIconProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-active={active}\n      className={cn(\"overflow-visible\", active ? \"[--move:1]\" : FOLLOW, className)}\n      {...props}\n    >\n      <g className={MOTION} style={{ transform: \"translateY(calc(var(--move) * -0.001px))\", ...HOP }}>\n        <path d=\"M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z\" />\n        <path d=\"M12 22V12\" />\n        <path d=\"M3.29 7 12 12l8.71-5\" />\n        <path\n          d=\"m7.5 4.27 9 5.15\"\n          pathLength={1}\n          strokeDasharray={1}\n          className={MOTION}\n          style={{ strokeDashoffset: \"calc(var(--move) * 0.001px)\", ...REDRAW }}\n        />\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/package-icon.tsx"
+    }
+  ]
+}

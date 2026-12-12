@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-sparkles",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/sparkles-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface SparklesIconProps extends React.ComponentProps<\"svg\"> {\n  /** \"thinking\" turns the big star and lets the sparks twinkle in turn. */\n  state?: \"idle\" | \"thinking\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-transform duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function SparklesIcon({ state = \"idle\", size = 24, label, className, ...props }: SparklesIconProps) {\n  const thinking = state === \"thinking\";\n  const twinkle = thinking ? \"animate-pulse\" : undefined;\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <path\n        d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z\"\n        className={MOTION}\n        style={{\n          transformOrigin: \"12px 12px\",\n          transform: thinking ? \"rotate(90deg) scale(0.9)\" : \"rotate(0deg) scale(1)\",\n          transitionDuration: \"500ms\",\n        }}\n      />\n      <path d=\"M20 2v4M22 4h-4\" className={twinkle} style={{ animationDuration: \"1.2s\" }} />\n      <circle cx=\"4\" cy=\"20\" r=\"2\" className={twinkle} style={{ animationDuration: \"1.2s\", animationDelay: \"600ms\" }} />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/sparkles-icon.tsx"
+    }
+  ]
+}

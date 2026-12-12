@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-battery",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/battery-icon.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Shapes from Lucide (ISC and MIT): https://lucide.dev/license\n\nexport interface BatteryIconProps extends React.ComponentProps<\"svg\"> {\n  /** Bars rise and fall with the charge, and \"charging\" swaps them for a bolt. */\n  state?: \"full\" | \"half\" | \"low\" | \"charging\";\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the icon is hidden from screen readers. */\n  label?: string;\n}\n\nconst MOTION =\n  \"transition-[opacity,transform,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nexport function BatteryIcon({ state = \"full\", size = 24, label, className, ...props }: BatteryIconProps) {\n  const charging = state === \"charging\";\n  const bars = { full: 3, half: 2, low: 1, charging: 0 }[state];\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={1.5}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-state={state}\n      className={cn(\"overflow-visible\", className)}\n      {...props}\n    >\n      <rect x=\"2\" y=\"6\" width=\"16\" height=\"12\" rx=\"2\" />\n      <path d=\"M22 14v-4\" />\n      {[6, 10, 14].map((x, index) => (\n        <path\n          key={x}\n          d={`M${x} 10v4`}\n          className={MOTION}\n          style={{\n            transformOrigin: `${x}px 12px`,\n            opacity: index < bars ? 1 : 0,\n            transform: index < bars ? \"scaleY(1)\" : \"scaleY(0)\",\n          }}\n        />\n      ))}\n      <path\n        d=\"m10.75 9-2 3h2.5l-2 3\"\n        pathLength={1}\n        strokeDasharray={1}\n        className={MOTION}\n        style={{ opacity: charging ? 1 : 0, strokeDashoffset: charging ? 0 : 1, transitionDelay: charging ? \"60ms\" : \"0ms\" }}\n      />\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/battery-icon.tsx"
+    }
+  ]
+}

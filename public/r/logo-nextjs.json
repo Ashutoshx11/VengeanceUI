@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "logo-nextjs",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/nextjs-logo.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\n// Drawing from Simple Icons (CC0): https://simpleicons.org\n// Next.js is a trademark of its owner, so check the brand rules first: https://vercel.com/design/brands#next-js\n// Brand color: #000000\n\n/** The outline draws itself, then the logo fills in. */\nexport interface NextjsLogoProps extends React.ComponentProps<\"svg\"> {\n  /** Holds the moved pose. Otherwise the logo moves while a parent with the `group` class is hovered or focused. */\n  active?: boolean;\n  /** Width and height in pixels. */\n  size?: number;\n  /** Accessible name. Without it the logo is hidden from screen readers. */\n  label?: string;\n}\n\n// Every moving part below multiplies by --move: 0 at rest, 1 while the logo is active.\nconst FOLLOW = \"[--move:0] group-hover:[--move:1] group-focus-visible:[--move:1]\";\nconst MOTION =\n  \"transition-[opacity,stroke-dashoffset] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\";\n\nconst SHAPE =\n  \"M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z\";\n\n// One-shot motion without keyframes: the value only changes by a thousandth, and the easing multiplies that on the way.\n// The time is also tied to --move, so nothing plays when the pointer leaves.\nconst FILL = {\n  transitionDuration: \"calc(var(--move) * 950ms)\",\n  transitionTimingFunction: \"linear(0, 860 12%, 880 48%, 1)\",\n};\nconst LINE = {\n  transitionDuration: \"calc(var(--move) * 950ms)\",\n  // Opacity first, then the line.\n  transitionTimingFunction: \"linear(0, 1000 5%, 1000 70%, 1), linear(0, 1000 0% 4%, 640 22%, 260 44%, 60 58%, 1 66%)\",\n};\n\nexport function NextjsLogo({ active = false, size = 24, label, className, ...props }: NextjsLogoProps) {\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"currentColor\"\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-active={active}\n      className={cn(\"overflow-visible\", active ? \"[--move:1]\" : FOLLOW, className)}\n      {...props}\n    >\n      {/* Solid logos look bigger than line icons, so this one sits a little inside the frame. */}\n      <g transform=\"translate(1.8 1.8) scale(0.85)\">\n        <path\n          d={SHAPE}\n          className={MOTION}\n          style={{ opacity: \"calc(1 - var(--move) * 0.001)\", ...FILL }}\n        />\n        <path\n          d={SHAPE}\n          fill=\"none\"\n          stroke=\"currentColor\"\n          strokeWidth={0.9}\n          strokeLinecap=\"round\"\n          pathLength={1}\n          strokeDasharray={1}\n          className={MOTION}\n          style={{\n            opacity: \"calc(var(--move) * 0.001)\",\n            strokeDashoffset: \"calc(var(--move) * 0.001px)\",\n            ...LINE,\n          }}\n        />\n      </g>\n    </svg>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/nextjs-logo.tsx"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon-swap",
+  "type": "registry:ui",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "components/icons/icon-swap.tsx",
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\nexport interface IconSwapProps extends Omit<React.ComponentProps<\"span\">, \"children\"> {\n  /** Shows `to` when true and `from` when false. */\n  active: boolean;\n  /** Icon shown while inactive. Any icon works, e.g. from lucide-react. */\n  from: React.ReactNode;\n  /** Icon shown while active. */\n  to: React.ReactNode;\n  /** How the icons trade places. */\n  effect?: \"scale\" | \"rotate\" | \"slide\";\n  /** Accessible name. Without it the icons are hidden from screen readers. */\n  label?: string;\n}\n\nconst REST = \"translateY(0%) rotate(0deg) scale(1)\";\n// Where `from` goes when it leaves, and where `to` waits before it arrives.\nconst AWAY = {\n  scale: [\"translateY(0%) rotate(0deg) scale(0.75)\", \"translateY(0%) rotate(0deg) scale(0.75)\"],\n  rotate: [\"translateY(0%) rotate(45deg) scale(0.75)\", \"translateY(0%) rotate(-45deg) scale(0.75)\"],\n  slide: [\"translateY(-25%) rotate(0deg) scale(1)\", \"translateY(25%) rotate(0deg) scale(1)\"],\n} as const;\n\nexport function IconSwap({ active, from, to, effect = \"scale\", label, className, ...props }: IconSwapProps) {\n  const layer = (icon: React.ReactNode, shown: boolean, away: string) => (\n    <span\n      className=\"col-start-1 row-start-1 inline-flex transition-[opacity,transform] duration-[250ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none\"\n      style={{ opacity: shown ? 1 : 0, transform: shown ? REST : away }}\n    >\n      {icon}\n    </span>\n  );\n\n  return (\n    <span\n      role={label ? \"img\" : undefined}\n      aria-label={label}\n      aria-hidden={label ? undefined : true}\n      data-active={active}\n      className={cn(\"inline-grid shrink-0 place-items-center\", className)}\n      {...props}\n    >\n      {layer(from, !active, AWAY[effect][0])}\n      {layer(to, active, AWAY[effect][1])}\n    </span>\n  );\n}\n",
+      "type": "registry:ui",
+      "target": "components/icons/icon-swap.tsx"
+    }
+  ]
+}

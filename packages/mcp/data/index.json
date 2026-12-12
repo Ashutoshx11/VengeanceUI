@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:33:53.351Z",
+  "generatedAt": "2026-12-12T19:40:17.815Z",
   "registryBaseUrl": "https://raw.githubusercontent.com/Ashutoshx11/VengeanceUI/main/public/r",
   "categories": [
     {
@@ -6949,6 +6949,1986 @@
       "slug": "voice-testimonials",
       "category": "Layout & Cards",
       "description": "Masonry wall of testimonial cards that play each person's voice note, with a scrubbable waveform and words that light up as they speak"
+    },
+    {
+      "name": "icon-chevron",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-copy",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-eye",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-swap",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-play",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-status",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-theme",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-arrow",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-bell",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-download",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-expand",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-fold",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-folder",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-heart",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-lock",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-menu",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-pin",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-plus",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-refresh",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-sidebar",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-trash",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icons",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-battery",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-bookmark",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-calendar",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-checkbox",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-clock",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-cloud",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-code",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-edit",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-external-link",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-globe",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-home",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-layers",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-layout",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-link",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-log-out",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-mail",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-message",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-mic",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-more",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-phone",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-rocket",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-search",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-send",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-settings",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-share",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-shield",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-sliders",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-sort",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-sparkles",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-star",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-submit",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-terminal",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-thumbs-up",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-toggle",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-trending-up",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-upload",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-user",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-video",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-volume",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-wifi",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-activity",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-alert",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-align",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-archive",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-arrow-up-right",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-book",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-bot",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-bug",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-building",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-camera",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-cart",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-chart",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-checks",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-credit-card",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-cursor",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-database",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-file",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-filter",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-flag",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-flask",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-gauge",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-gift",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-git-branch",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-grip",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-help",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-history",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-hourglass",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-image",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-inbox",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-info",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-key",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-life-buoy",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-lightbulb",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-list-checks",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-log-in",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-map-pin",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-package",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-palette",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-paperclip",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-paw",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-plug",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-printer",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-pull-request",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-repeat",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-reset",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-save",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-scan",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-server",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-shuffle",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-smile",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-tag",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-thermometer",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-trophy",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-truck",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-undo",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-users",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-webhook",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-wrench",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-zap",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "icon-zoom",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-android",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-apple",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-bluesky",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-bun",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-claude",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-codeforces",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-discord",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-docker",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-facebook",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-figma",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-gemini",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-git",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-github",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-google",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-instagram",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-kofi",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-leetcode",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-nextjs",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-notion",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-npm",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-perplexity",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-pinterest",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-postgresql",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-react",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-reddit",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-shadcn",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-shopify",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-spotify",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-stripe",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-supabase",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-tailwind",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-telegram",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-threads",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-tiktok",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-twitch",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-typescript",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-upwork",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-vercel",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-whatsapp",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-wordpress",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-x",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logo-youtube",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
+    },
+    {
+      "name": "logos",
+      "type": "registry:ui",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "inCatalog": false,
+      "slug": null,
+      "category": null,
+      "description": null
     }
   ],
   "lookups": {
