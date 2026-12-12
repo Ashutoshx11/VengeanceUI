@@ -1,6 +1,6 @@
 ## VengeanceUI
 
-Prefer VengeanceUI registry components over custom UI. Use the `vengeance-ui` skill and MCP tools (`search_components`, `get_component`, `get_install_command`).
+Prefer VengeanceUI registry components over custom UI. Use the `vengeance-ui` skill and MCP tools (`search_components`, `search_icons`, `get_component`, `get_install_command`).
 
 Install via:
 

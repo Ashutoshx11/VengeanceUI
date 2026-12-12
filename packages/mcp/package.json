@@ -1,14 +1,34 @@
 {
   "name": "vengeanceui-mcp",
   "version": "0.1.0",
-  "description": "MCP server for searching and installing VengeanceUI registry components",
+  "description": "MCP server for searching and installing VengeanceUI components, animated icons and brand logos",
+  "keywords": [
+    "vengeanceui",
+    "mcp",
+    "mcp-server",
+    "modelcontextprotocol",
+    "shadcn",
+    "react",
+    "tailwindcss",
+    "animated-icons"
+  ],
+  "homepage": "https://www.vengenceui.com/docs/cli",
+  "bugs": {
+    "url": "https://github.com/Ashutoshx11/VengeanceUI/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ashutoshx11/VengeanceUI.git",
+    "directory": "packages/mcp"
+  },
   "type": "module",
   "bin": {
-    "vengeanceui-mcp": "./dist/index.js"
+    "vengeanceui-mcp": "dist/index.js"
   },
   "main": "./dist/index.js",
   "files": [
     "dist",
+    "!dist/smoke.*",
     "data"
   ],
   "scripts": {

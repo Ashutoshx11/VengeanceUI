@@ -17,6 +17,21 @@ export interface ComponentEntry {
   additionalPropSections: unknown[] | null;
 }
 
+export interface IconEntry {
+  /** React component name, e.g. TrashIcon. */
+  name: string;
+  /** Registry install name, e.g. icon-trash. */
+  registryName: string;
+  category: string;
+  description: string;
+  keywords: string;
+  /** The prop that changes the pose, or null for icons that only move on hover. */
+  prop: string | null;
+  states: string[] | null;
+  movesOnHover: boolean;
+  usageCode: string;
+}
+
 export interface RegistryEntry {
   name: string;
   type: string;
@@ -28,10 +43,10 @@ export interface RegistryEntry {
 }
 
 export interface ComponentIndex {
-  generatedAt: string;
   registryBaseUrl: string;
   categories: { name: string; count: number }[];
   components: ComponentEntry[];
+  icons: IconEntry[];
   registry: RegistryEntry[];
   lookups: {
     bySlug: Record<string, string>;

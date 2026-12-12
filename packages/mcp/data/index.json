@@ -1,5 +1,4 @@
 {
-  "generatedAt": "2026-12-12T19:40:17.815Z",
   "registryBaseUrl": "https://raw.githubusercontent.com/Ashutoshx11/VengeanceUI/main/public/r",
   "categories": [
     {
@@ -5481,6 +5480,2005 @@
         }
       ],
       "additionalPropSections": null
+    }
+  ],
+  "icons": [
+    {
+      "name": "CopyIcon",
+      "registryName": "icon-copy",
+      "category": "Actions",
+      "description": "Two sheets merge and a check draws in their place.",
+      "keywords": "clipboard duplicate check done",
+      "prop": "state",
+      "states": [
+        "idle",
+        "copied"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { CopyIcon } from \"@/components/icons/copy-icon\";\n\n<CopyIcon state={copied ? \"copied\" : \"idle\"} />"
+    },
+    {
+      "name": "ChevronIcon",
+      "registryName": "icon-chevron",
+      "category": "Interface",
+      "description": "Folds through a flat line to point the other way.",
+      "keywords": "caret accordion dropdown select arrow",
+      "prop": "direction",
+      "states": [
+        "down",
+        "up",
+        "left",
+        "right"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { ChevronIcon } from \"@/components/icons/chevron-icon\";\n\n<ChevronIcon direction={open ? \"up\" : \"down\"} />"
+    },
+    {
+      "name": "SearchIcon",
+      "registryName": "icon-search",
+      "category": "Interface",
+      "description": "The lens shrinks away while its handle grows into an X.",
+      "keywords": "find magnifier clear x",
+      "prop": "state",
+      "states": [
+        "search",
+        "close"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { SearchIcon } from \"@/components/icons/search-icon\";\n\n<SearchIcon state={open ? \"close\" : \"search\"} />"
+    },
+    {
+      "name": "HeartIcon",
+      "registryName": "icon-heart",
+      "category": "Social",
+      "description": "A filled heart grows into place.",
+      "keywords": "like love favorite favourite",
+      "prop": "state",
+      "states": [
+        "off",
+        "liked"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { HeartIcon } from \"@/components/icons/heart-icon\";\n\n<HeartIcon state={liked ? \"liked\" : \"off\"} />"
+    },
+    {
+      "name": "SettingsIcon",
+      "registryName": "icon-settings",
+      "category": "Interface",
+      "description": "Turns by one tooth, so it lands looking the same.",
+      "keywords": "gear cog preferences options",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { SettingsIcon } from \"@/components/icons/settings-icon\";\n\n<button className=\"group\">\n  <SettingsIcon />\n</button>"
+    },
+    {
+      "name": "BellIcon",
+      "registryName": "icon-bell",
+      "category": "Social",
+      "description": "Swings once when it rings, or takes a slash when muted.",
+      "keywords": "notification alert mute silence",
+      "prop": "state",
+      "states": [
+        "idle",
+        "ringing",
+        "muted"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { BellIcon } from \"@/components/icons/bell-icon\";\n\n<BellIcon state={muted ? \"muted\" : \"idle\"} />"
+    },
+    {
+      "name": "PlayIcon",
+      "registryName": "icon-play",
+      "category": "Media",
+      "description": "The triangle folds away and two bars part from the middle.",
+      "keywords": "pause media audio video player",
+      "prop": "state",
+      "states": [
+        "play",
+        "pause"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { PlayIcon } from \"@/components/icons/play-icon\";\n\n<PlayIcon state={playing ? \"pause\" : \"play\"} />"
+    },
+    {
+      "name": "StatusIcon",
+      "registryName": "icon-status",
+      "category": "Status",
+      "description": "One ring that spins, then closes around a check or a cross.",
+      "keywords": "spinner loader check cross result saving",
+      "prop": "state",
+      "states": [
+        "idle",
+        "loading",
+        "success",
+        "error"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { StatusIcon } from \"@/components/icons/status-icon\";\n\n<StatusIcon state={status} />"
+    },
+    {
+      "name": "ThemeIcon",
+      "registryName": "icon-theme",
+      "category": "Interface",
+      "description": "The sun pulls in its rays while the moon turns into place.",
+      "keywords": "sun moon mode appearance",
+      "prop": "state",
+      "states": [
+        "light",
+        "dark"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { ThemeIcon } from \"@/components/icons/theme-icon\";\n\n<ThemeIcon state={isDark ? \"dark\" : \"light\"} />"
+    },
+    {
+      "name": "MailIcon",
+      "registryName": "icon-mail",
+      "category": "Social",
+      "description": "The flap of the envelope lifts.",
+      "keywords": "email inbox envelope read unread",
+      "prop": "state",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { MailIcon } from \"@/components/icons/mail-icon\";\n\n<MailIcon state={read ? \"open\" : \"closed\"} />"
+    },
+    {
+      "name": "VolumeIcon",
+      "registryName": "icon-volume",
+      "category": "Media",
+      "description": "The waves fall back into the speaker and a cross takes their place.",
+      "keywords": "sound audio speaker mute",
+      "prop": "state",
+      "states": [
+        "high",
+        "low",
+        "muted"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { VolumeIcon } from \"@/components/icons/volume-icon\";\n\n<VolumeIcon state={muted ? \"muted\" : \"high\"} />"
+    },
+    {
+      "name": "DownloadIcon",
+      "registryName": "icon-download",
+      "category": "Actions",
+      "description": "The arrow drops into a spinner, then a check lands in the tray.",
+      "keywords": "save export file progress",
+      "prop": "state",
+      "states": [
+        "idle",
+        "loading",
+        "done"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { DownloadIcon } from \"@/components/icons/download-icon\";\n\n<DownloadIcon state={download} />"
+    },
+    {
+      "name": "MenuIcon",
+      "registryName": "icon-menu",
+      "category": "Interface",
+      "description": "The outer lines cross into an X as the middle one shrinks.",
+      "keywords": "hamburger navigation x",
+      "prop": "state",
+      "states": [
+        "menu",
+        "close"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { MenuIcon } from \"@/components/icons/menu-icon\";\n\n<MenuIcon state={open ? \"close\" : \"menu\"} />"
+    },
+    {
+      "name": "StarIcon",
+      "registryName": "icon-star",
+      "category": "Social",
+      "description": "A filled star turns into place.",
+      "keywords": "favorite favourite rate rating",
+      "prop": "state",
+      "states": [
+        "off",
+        "starred"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { StarIcon } from \"@/components/icons/star-icon\";\n\n<StarIcon state={starred ? \"starred\" : \"off\"} />"
+    },
+    {
+      "name": "MicIcon",
+      "registryName": "icon-mic",
+      "category": "Media",
+      "description": "A slash draws across and opens a gap around itself.",
+      "keywords": "microphone record voice mute call",
+      "prop": "state",
+      "states": [
+        "on",
+        "muted"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { MicIcon } from \"@/components/icons/mic-icon\";\n\n<MicIcon state={muted ? \"muted\" : \"on\"} />"
+    },
+    {
+      "name": "SubmitIcon",
+      "registryName": "icon-submit",
+      "category": "Actions",
+      "description": "The arrow folds into a solid square while the answer is still coming.",
+      "keywords": "ai chat prompt stop generate arrow up",
+      "prop": "state",
+      "states": [
+        "send",
+        "stop"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { SubmitIcon } from \"@/components/icons/submit-icon\";\n\n<SubmitIcon state={streaming ? \"stop\" : \"send\"} />"
+    },
+    {
+      "name": "TrashIcon",
+      "registryName": "icon-trash",
+      "category": "Actions",
+      "description": "The lid tips up.",
+      "keywords": "delete remove bin",
+      "prop": "state",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { TrashIcon } from \"@/components/icons/trash-icon\";\n\n<TrashIcon state={confirming ? \"open\" : \"closed\"} />"
+    },
+    {
+      "name": "SparklesIcon",
+      "registryName": "icon-sparkles",
+      "category": "Status",
+      "description": "The big star turns and the small sparks twinkle in turn.",
+      "keywords": "ai magic generate thinking stars",
+      "prop": "state",
+      "states": [
+        "idle",
+        "thinking"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { SparklesIcon } from \"@/components/icons/sparkles-icon\";\n\n<SparklesIcon state={thinking ? \"thinking\" : \"idle\"} />"
+    },
+    {
+      "name": "EyeIcon",
+      "registryName": "icon-eye",
+      "category": "Interface",
+      "description": "A slash draws across and opens a gap around itself.",
+      "keywords": "password show hide reveal visibility",
+      "prop": "state",
+      "states": [
+        "visible",
+        "hidden"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { EyeIcon } from \"@/components/icons/eye-icon\";\n\n<EyeIcon state={show ? \"visible\" : \"hidden\"} />"
+    },
+    {
+      "name": "SendIcon",
+      "registryName": "icon-send",
+      "category": "Social",
+      "description": "The paper plane flies off and a check draws.",
+      "keywords": "message submit email paper plane",
+      "prop": "state",
+      "states": [
+        "idle",
+        "sent"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { SendIcon } from \"@/components/icons/send-icon\";\n\n<SendIcon state={sent ? \"sent\" : \"idle\"} />"
+    },
+    {
+      "name": "LockIcon",
+      "registryName": "icon-lock",
+      "category": "Status",
+      "description": "The shackle lifts and pulls its right leg out.",
+      "keywords": "unlock private security password",
+      "prop": "state",
+      "states": [
+        "locked",
+        "unlocked"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { LockIcon } from \"@/components/icons/lock-icon\";\n\n<LockIcon state={locked ? \"locked\" : \"unlocked\"} />"
+    },
+    {
+      "name": "FolderIcon",
+      "registryName": "icon-folder",
+      "category": "Interface",
+      "description": "The front of the folder tips forward.",
+      "keywords": "directory files tree",
+      "prop": "state",
+      "states": [
+        "closed",
+        "open"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { FolderIcon } from \"@/components/icons/folder-icon\";\n\n<FolderIcon state={open ? \"open\" : \"closed\"} />"
+    },
+    {
+      "name": "ExternalLinkIcon",
+      "registryName": "icon-external-link",
+      "category": "Actions",
+      "description": "The arrow leaves through the open corner.",
+      "keywords": "open new tab url",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ExternalLinkIcon } from \"@/components/icons/external-link-icon\";\n\n<button className=\"group\">\n  <ExternalLinkIcon />\n</button>"
+    },
+    {
+      "name": "CheckboxIcon",
+      "registryName": "icon-checkbox",
+      "category": "Interface",
+      "description": "A check draws in, or a dash for a partly selected list.",
+      "keywords": "tick select done todo indeterminate",
+      "prop": "state",
+      "states": [
+        "unchecked",
+        "checked",
+        "mixed"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { CheckboxIcon } from \"@/components/icons/checkbox-icon\";\n\n<CheckboxIcon state={checked ? \"checked\" : \"unchecked\"} />"
+    },
+    {
+      "name": "ToggleIcon",
+      "registryName": "icon-toggle",
+      "category": "Interface",
+      "description": "The knob slides across and the track fills.",
+      "keywords": "switch enable disable setting",
+      "prop": "state",
+      "states": [
+        "off",
+        "on"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { ToggleIcon } from \"@/components/icons/toggle-icon\";\n\n<ToggleIcon state={enabled ? \"on\" : \"off\"} />"
+    },
+    {
+      "name": "RefreshIcon",
+      "registryName": "icon-refresh",
+      "category": "Actions",
+      "description": "The arrows spin while you wait, then give way to a check.",
+      "keywords": "reload sync retry update spinner",
+      "prop": "state",
+      "states": [
+        "idle",
+        "loading",
+        "done"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { RefreshIcon } from \"@/components/icons/refresh-icon\";\n\n<RefreshIcon state={sync} />"
+    },
+    {
+      "name": "MessageIcon",
+      "registryName": "icon-message",
+      "category": "Social",
+      "description": "The corner opens for a dot, or three dots pulse while someone types.",
+      "keywords": "chat comment bubble notification",
+      "prop": "state",
+      "states": [
+        "idle",
+        "unread",
+        "typing"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { MessageIcon } from \"@/components/icons/message-icon\";\n\n<MessageIcon state={unread ? \"unread\" : \"idle\"} />"
+    },
+    {
+      "name": "UserIcon",
+      "registryName": "icon-user",
+      "category": "Social",
+      "description": "The plus turns into a check.",
+      "keywords": "person follow invite member account profile",
+      "prop": "state",
+      "states": [
+        "add",
+        "added"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { UserIcon } from \"@/components/icons/user-icon\";\n\n<UserIcon state={added ? \"added\" : \"add\"} />"
+    },
+    {
+      "name": "CalendarIcon",
+      "registryName": "icon-calendar",
+      "category": "Status",
+      "description": "The rings dip and a check draws on the page.",
+      "keywords": "date event schedule booking",
+      "prop": "state",
+      "states": [
+        "idle",
+        "booked"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { CalendarIcon } from \"@/components/icons/calendar-icon\";\n\n<CalendarIcon state={booked ? \"booked\" : \"idle\"} />"
+    },
+    {
+      "name": "RocketIcon",
+      "registryName": "icon-rocket",
+      "category": "Actions",
+      "description": "Lifts off a little and the flame grows.",
+      "keywords": "launch deploy ship start",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { RocketIcon } from \"@/components/icons/rocket-icon\";\n\n<button className=\"group\">\n  <RocketIcon />\n</button>"
+    },
+    {
+      "name": "HomeIcon",
+      "registryName": "icon-home",
+      "category": "Interface",
+      "description": "The door draws itself again.",
+      "keywords": "house start dashboard",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { HomeIcon } from \"@/components/icons/home-icon\";\n\n<button className=\"group\">\n  <HomeIcon />\n</button>"
+    },
+    {
+      "name": "BookmarkIcon",
+      "registryName": "icon-bookmark",
+      "category": "Social",
+      "description": "The ribbon fills from the top down.",
+      "keywords": "save read later favorite",
+      "prop": "state",
+      "states": [
+        "off",
+        "saved"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { BookmarkIcon } from \"@/components/icons/bookmark-icon\";\n\n<BookmarkIcon state={saved ? \"saved\" : \"off\"} />"
+    },
+    {
+      "name": "LayoutIcon",
+      "registryName": "icon-layout",
+      "category": "Interface",
+      "description": "Two of the squares open into lines of text.",
+      "keywords": "view grid list gallery",
+      "prop": "state",
+      "states": [
+        "grid",
+        "list"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { LayoutIcon } from \"@/components/icons/layout-icon\";\n\n<LayoutIcon state={view} />"
+    },
+    {
+      "name": "WifiIcon",
+      "registryName": "icon-wifi",
+      "category": "Status",
+      "description": "The outer bars dim, or a slash draws across them.",
+      "keywords": "network offline connection signal internet",
+      "prop": "state",
+      "states": [
+        "strong",
+        "weak",
+        "off"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { WifiIcon } from \"@/components/icons/wifi-icon\";\n\n<WifiIcon state={online ? \"strong\" : \"off\"} />"
+    },
+    {
+      "name": "UploadIcon",
+      "registryName": "icon-upload",
+      "category": "Actions",
+      "description": "The arrow lifts into a spinner, then a check lands in the tray.",
+      "keywords": "import file progress",
+      "prop": "state",
+      "states": [
+        "idle",
+        "loading",
+        "done"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { UploadIcon } from \"@/components/icons/upload-icon\";\n\n<UploadIcon state={upload} />"
+    },
+    {
+      "name": "ClockIcon",
+      "registryName": "icon-clock",
+      "category": "Status",
+      "description": "An hour passes in under a second.",
+      "keywords": "time history recent schedule",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ClockIcon } from \"@/components/icons/clock-icon\";\n\n<button className=\"group\">\n  <ClockIcon />\n</button>"
+    },
+    {
+      "name": "PlusIcon",
+      "registryName": "icon-plus",
+      "category": "Actions",
+      "description": "Flattens into a minus or turns into an X.",
+      "keywords": "add new create remove minus x accordion",
+      "prop": "state",
+      "states": [
+        "plus",
+        "minus",
+        "close"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { PlusIcon } from \"@/components/icons/plus-icon\";\n\n<PlusIcon state={open ? \"minus\" : \"plus\"} />"
+    },
+    {
+      "name": "ThumbsUpIcon",
+      "registryName": "icon-thumbs-up",
+      "category": "Social",
+      "description": "The thumb tips back and forth once and fills.",
+      "keywords": "like vote feedback dislike thumbs down",
+      "prop": "state",
+      "states": [
+        "off",
+        "liked"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { ThumbsUpIcon } from \"@/components/icons/thumbs-up-icon\";\n\n<ThumbsUpIcon state={liked ? \"liked\" : \"off\"} />"
+    },
+    {
+      "name": "VideoIcon",
+      "registryName": "icon-video",
+      "category": "Media",
+      "description": "A slash draws across and opens a gap around itself.",
+      "keywords": "camera call meeting record",
+      "prop": "state",
+      "states": [
+        "on",
+        "off"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { VideoIcon } from \"@/components/icons/video-icon\";\n\n<VideoIcon state={camera ? \"on\" : \"off\"} />"
+    },
+    {
+      "name": "LinkIcon",
+      "registryName": "icon-link",
+      "category": "Actions",
+      "description": "The two links let go of each other with a small spark.",
+      "keywords": "url chain unlink connect disconnect",
+      "prop": "state",
+      "states": [
+        "linked",
+        "unlinked"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { LinkIcon } from \"@/components/icons/link-icon\";\n\n<LinkIcon state={linked ? \"linked\" : \"unlinked\"} />"
+    },
+    {
+      "name": "EditIcon",
+      "registryName": "icon-edit",
+      "category": "Actions",
+      "description": "The pencil scribbles and its line draws again.",
+      "keywords": "pencil write rename pen",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { EditIcon } from \"@/components/icons/edit-icon\";\n\n<button className=\"group\">\n  <EditIcon />\n</button>"
+    },
+    {
+      "name": "SidebarIcon",
+      "registryName": "icon-sidebar",
+      "category": "Interface",
+      "description": "The divider slides out and the panel fills.",
+      "keywords": "panel drawer layout collapse",
+      "prop": "state",
+      "states": [
+        "open",
+        "closed"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { SidebarIcon } from \"@/components/icons/sidebar-icon\";\n\n<SidebarIcon state={open ? \"open\" : \"closed\"} />"
+    },
+    {
+      "name": "ShareIcon",
+      "registryName": "icon-share",
+      "category": "Social",
+      "description": "The lines run out to the two dots again.",
+      "keywords": "send network nodes",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ShareIcon } from \"@/components/icons/share-icon\";\n\n<button className=\"group\">\n  <ShareIcon />\n</button>"
+    },
+    {
+      "name": "CloudIcon",
+      "registryName": "icon-cloud",
+      "category": "Status",
+      "description": "A small ring spins inside the cloud, then turns into a check.",
+      "keywords": "backup save sync storage",
+      "prop": "state",
+      "states": [
+        "idle",
+        "syncing",
+        "synced"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { CloudIcon } from \"@/components/icons/cloud-icon\";\n\n<CloudIcon state={sync} />"
+    },
+    {
+      "name": "BatteryIcon",
+      "registryName": "icon-battery",
+      "category": "Status",
+      "description": "Bars rise and fall with the charge, and a bolt draws while charging.",
+      "keywords": "power charge energy",
+      "prop": "state",
+      "states": [
+        "full",
+        "half",
+        "low",
+        "charging"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { BatteryIcon } from \"@/components/icons/battery-icon\";\n\n<BatteryIcon state={battery} />"
+    },
+    {
+      "name": "SortIcon",
+      "registryName": "icon-sort",
+      "category": "Interface",
+      "description": "One arrow steps forward and the other dims.",
+      "keywords": "order table column arrows",
+      "prop": "state",
+      "states": [
+        "none",
+        "ascending",
+        "descending"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { SortIcon } from \"@/components/icons/sort-icon\";\n\n<SortIcon state={sort} />"
+    },
+    {
+      "name": "PhoneIcon",
+      "registryName": "icon-phone",
+      "category": "Social",
+      "description": "The handset shakes as it rings and lies down when the call ends.",
+      "keywords": "call telephone hang up",
+      "prop": "state",
+      "states": [
+        "idle",
+        "ringing",
+        "ended"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { PhoneIcon } from \"@/components/icons/phone-icon\";\n\n<PhoneIcon state={call} />"
+    },
+    {
+      "name": "GlobeIcon",
+      "registryName": "icon-globe",
+      "category": "Status",
+      "description": "The globe makes half a turn.",
+      "keywords": "world language website public",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { GlobeIcon } from \"@/components/icons/globe-icon\";\n\n<button className=\"group\">\n  <GlobeIcon />\n</button>"
+    },
+    {
+      "name": "PinIcon",
+      "registryName": "icon-pin",
+      "category": "Actions",
+      "description": "A slash draws across and opens a gap around itself.",
+      "keywords": "unpin stick keep tack",
+      "prop": "state",
+      "states": [
+        "pinned",
+        "unpinned"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { PinIcon } from \"@/components/icons/pin-icon\";\n\n<PinIcon state={pinned ? \"pinned\" : \"unpinned\"} />"
+    },
+    {
+      "name": "ShieldIcon",
+      "registryName": "icon-shield",
+      "category": "Status",
+      "description": "A check or an exclamation mark draws inside.",
+      "keywords": "security protect safe warning verified",
+      "prop": "state",
+      "states": [
+        "idle",
+        "verified",
+        "alert"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { ShieldIcon } from \"@/components/icons/shield-icon\";\n\n<ShieldIcon state={security} />"
+    },
+    {
+      "name": "MoreIcon",
+      "registryName": "icon-more",
+      "category": "Interface",
+      "description": "The three dots hop one after another.",
+      "keywords": "ellipsis menu options dots",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { MoreIcon } from \"@/components/icons/more-icon\";\n\n<button className=\"group\">\n  <MoreIcon />\n</button>"
+    },
+    {
+      "name": "TerminalIcon",
+      "registryName": "icon-terminal",
+      "category": "Developer",
+      "description": "The prompt steps forward and the cursor blinks.",
+      "keywords": "console command cli shell",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { TerminalIcon } from \"@/components/icons/terminal-icon\";\n\n<button className=\"group\">\n  <TerminalIcon />\n</button>"
+    },
+    {
+      "name": "ExpandIcon",
+      "registryName": "icon-expand",
+      "category": "Interface",
+      "description": "Both arrowheads slide inward and fold to face each other.",
+      "keywords": "fullscreen maximize minimize shrink",
+      "prop": "state",
+      "states": [
+        "expand",
+        "collapse"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { ExpandIcon } from \"@/components/icons/expand-icon\";\n\n<ExpandIcon state={full ? \"collapse\" : \"expand\"} />"
+    },
+    {
+      "name": "LogOutIcon",
+      "registryName": "icon-log-out",
+      "category": "Actions",
+      "description": "The arrow steps out of the door.",
+      "keywords": "sign out exit leave",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { LogOutIcon } from \"@/components/icons/log-out-icon\";\n\n<button className=\"group\">\n  <LogOutIcon />\n</button>"
+    },
+    {
+      "name": "TrendingUpIcon",
+      "registryName": "icon-trending-up",
+      "category": "Status",
+      "description": "The line draws back and climbs to its arrowhead again.",
+      "keywords": "chart growth analytics stats",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { TrendingUpIcon } from \"@/components/icons/trending-up-icon\";\n\n<button className=\"group\">\n  <TrendingUpIcon />\n</button>"
+    },
+    {
+      "name": "LayersIcon",
+      "registryName": "icon-layers",
+      "category": "Interface",
+      "description": "The sheets spread apart.",
+      "keywords": "stack components",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { LayersIcon } from \"@/components/icons/layers-icon\";\n\n<button className=\"group\">\n  <LayersIcon />\n</button>"
+    },
+    {
+      "name": "SlidersIcon",
+      "registryName": "icon-sliders",
+      "category": "Interface",
+      "description": "The knobs slide to new places.",
+      "keywords": "filter settings adjust controls",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { SlidersIcon } from \"@/components/icons/sliders-icon\";\n\n<button className=\"group\">\n  <SlidersIcon />\n</button>"
+    },
+    {
+      "name": "CodeIcon",
+      "registryName": "icon-code",
+      "category": "Developer",
+      "description": "The brackets part and the slash draws again.",
+      "keywords": "developer brackets source",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { CodeIcon } from \"@/components/icons/code-icon\";\n\n<button className=\"group\">\n  <CodeIcon />\n</button>"
+    },
+    {
+      "name": "FoldIcon",
+      "registryName": "icon-fold",
+      "category": "Interface",
+      "description": "Two chevrons flip to point together or apart.",
+      "keywords": "unfold collapse chevrons sort code",
+      "prop": "state",
+      "states": [
+        "folded",
+        "unfolded"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { FoldIcon } from \"@/components/icons/fold-icon\";\n\n<FoldIcon state={open ? \"unfolded\" : \"folded\"} />"
+    },
+    {
+      "name": "ArrowIcon",
+      "registryName": "icon-arrow",
+      "category": "Interface",
+      "description": "Reaches the way it points when its parent is hovered or focused.",
+      "keywords": "next previous link cta hover",
+      "prop": "direction",
+      "states": [
+        "right",
+        "left",
+        "up",
+        "down"
+      ],
+      "movesOnHover": true,
+      "usageCode": "import { ArrowIcon } from \"@/components/icons/arrow-icon\";\n\n<button className=\"group\">\n  <ArrowIcon direction=\"right\" />\n</button>"
+    },
+    {
+      "name": "FilterIcon",
+      "registryName": "icon-filter",
+      "category": "Interface",
+      "description": "The funnel fills from the top when a filter is on.",
+      "keywords": "funnel refine sort list",
+      "prop": "state",
+      "states": [
+        "off",
+        "active"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { FilterIcon } from \"@/components/icons/filter-icon\";\n\n<FilterIcon state={filters.length ? \"active\" : \"off\"} />"
+    },
+    {
+      "name": "InfoIcon",
+      "registryName": "icon-info",
+      "category": "Status",
+      "description": "The dot of the i hops.",
+      "keywords": "about information details tooltip",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { InfoIcon } from \"@/components/icons/info-icon\";\n\n<button className=\"group\">\n  <InfoIcon />\n</button>"
+    },
+    {
+      "name": "FileIcon",
+      "registryName": "icon-file",
+      "category": "Interface",
+      "description": "The lines of text give way to a plus or a check.",
+      "keywords": "document page text new add done",
+      "prop": "state",
+      "states": [
+        "text",
+        "add",
+        "done"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { FileIcon } from \"@/components/icons/file-icon\";\n\n<FileIcon state={uploaded ? \"done\" : \"text\"} />"
+    },
+    {
+      "name": "UsersIcon",
+      "registryName": "icon-users",
+      "category": "Social",
+      "description": "The second person steps back and out again.",
+      "keywords": "people team group members",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { UsersIcon } from \"@/components/icons/users-icon\";\n\n<button className=\"group\">\n  <UsersIcon />\n</button>"
+    },
+    {
+      "name": "ArrowUpRightIcon",
+      "registryName": "icon-arrow-up-right",
+      "category": "Interface",
+      "description": "Reaches for the corner it points at.",
+      "keywords": "external diagonal link open visit",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ArrowUpRightIcon } from \"@/components/icons/arrow-up-right-icon\";\n\n<button className=\"group\">\n  <ArrowUpRightIcon />\n</button>"
+    },
+    {
+      "name": "SaveIcon",
+      "registryName": "icon-save",
+      "category": "Actions",
+      "description": "The label drops out of the disk and a check draws.",
+      "keywords": "floppy disk store done",
+      "prop": "state",
+      "states": [
+        "idle",
+        "saved"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { SaveIcon } from \"@/components/icons/save-icon\";\n\n<SaveIcon state={saved ? \"saved\" : \"idle\"} />"
+    },
+    {
+      "name": "ImageIcon",
+      "registryName": "icon-image",
+      "category": "Media",
+      "description": "The sun dips and comes up over the hill.",
+      "keywords": "picture photo gallery",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ImageIcon } from \"@/components/icons/image-icon\";\n\n<button className=\"group\">\n  <ImageIcon />\n</button>"
+    },
+    {
+      "name": "BookIcon",
+      "registryName": "icon-book",
+      "category": "Interface",
+      "description": "A page turns from right to left.",
+      "keywords": "docs read documentation guide",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { BookIcon } from \"@/components/icons/book-icon\";\n\n<button className=\"group\">\n  <BookIcon />\n</button>"
+    },
+    {
+      "name": "AlertIcon",
+      "registryName": "icon-alert",
+      "category": "Status",
+      "description": "Rocks a little on its base, like a warning sign.",
+      "keywords": "warning triangle danger caution error",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { AlertIcon } from \"@/components/icons/alert-icon\";\n\n<button className=\"group\">\n  <AlertIcon />\n</button>"
+    },
+    {
+      "name": "CartIcon",
+      "registryName": "icon-cart",
+      "category": "Commerce",
+      "description": "The cart rolls forward and back while a check draws in the basket.",
+      "keywords": "shopping add to cart shop checkout buy",
+      "prop": "state",
+      "states": [
+        "idle",
+        "added"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { CartIcon } from \"@/components/icons/cart-icon\";\n\n<CartIcon state={added ? \"added\" : \"idle\"} />"
+    },
+    {
+      "name": "TagIcon",
+      "registryName": "icon-tag",
+      "category": "Commerce",
+      "description": "Swings from its hole.",
+      "keywords": "label price category",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { TagIcon } from \"@/components/icons/tag-icon\";\n\n<button className=\"group\">\n  <TagIcon />\n</button>"
+    },
+    {
+      "name": "ResetIcon",
+      "registryName": "icon-reset",
+      "category": "Actions",
+      "description": "Winds back a little and lets go.",
+      "keywords": "rotate restart restore undo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ResetIcon } from \"@/components/icons/reset-icon\";\n\n<button className=\"group\">\n  <ResetIcon />\n</button>"
+    },
+    {
+      "name": "UndoIcon",
+      "registryName": "icon-undo",
+      "category": "Actions",
+      "description": "Swings back and springs into place.",
+      "keywords": "redo revert back history",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { UndoIcon } from \"@/components/icons/undo-icon\";\n\n<button className=\"group\">\n  <UndoIcon />\n</button>"
+    },
+    {
+      "name": "PaperclipIcon",
+      "registryName": "icon-paperclip",
+      "category": "Actions",
+      "description": "Slips off and back on, the way a clip slides over paper.",
+      "keywords": "attach attachment file",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { PaperclipIcon } from \"@/components/icons/paperclip-icon\";\n\n<button className=\"group\">\n  <PaperclipIcon />\n</button>"
+    },
+    {
+      "name": "PullRequestIcon",
+      "registryName": "icon-pull-request",
+      "category": "Developer",
+      "description": "The branch merges back into the trunk, or is cut off with a cross.",
+      "keywords": "git merge github pr branch closed",
+      "prop": "state",
+      "states": [
+        "open",
+        "merged",
+        "closed"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { PullRequestIcon } from \"@/components/icons/pull-request-icon\";\n\n<PullRequestIcon state={merged ? \"merged\" : \"open\"} />"
+    },
+    {
+      "name": "KeyIcon",
+      "registryName": "icon-key",
+      "category": "Interface",
+      "description": "Turns as if it were in a lock.",
+      "keywords": "password api access secret",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { KeyIcon } from \"@/components/icons/key-icon\";\n\n<button className=\"group\">\n  <KeyIcon />\n</button>"
+    },
+    {
+      "name": "ZapIcon",
+      "registryName": "icon-zap",
+      "category": "Status",
+      "description": "A filled bolt pops into place.",
+      "keywords": "lightning bolt fast power flash",
+      "prop": "state",
+      "states": [
+        "off",
+        "on"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { ZapIcon } from \"@/components/icons/zap-icon\";\n\n<ZapIcon state={boosted ? \"on\" : \"off\"} />"
+    },
+    {
+      "name": "ArchiveIcon",
+      "registryName": "icon-archive",
+      "category": "Actions",
+      "description": "The lid lifts off the box.",
+      "keywords": "box store storage",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ArchiveIcon } from \"@/components/icons/archive-icon\";\n\n<button className=\"group\">\n  <ArchiveIcon />\n</button>"
+    },
+    {
+      "name": "DatabaseIcon",
+      "registryName": "icon-database",
+      "category": "Developer",
+      "description": "The middle layer dips and settles.",
+      "keywords": "storage sql data",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { DatabaseIcon } from \"@/components/icons/database-icon\";\n\n<button className=\"group\">\n  <DatabaseIcon />\n</button>"
+    },
+    {
+      "name": "GitBranchIcon",
+      "registryName": "icon-git-branch",
+      "category": "Developer",
+      "description": "The branch grows out of the trunk again.",
+      "keywords": "github version fork",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { GitBranchIcon } from \"@/components/icons/git-branch-icon\";\n\n<button className=\"group\">\n  <GitBranchIcon />\n</button>"
+    },
+    {
+      "name": "ServerIcon",
+      "registryName": "icon-server",
+      "category": "Developer",
+      "description": "The two lights blink one after the other.",
+      "keywords": "hosting backend rack",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ServerIcon } from \"@/components/icons/server-icon\";\n\n<button className=\"group\">\n  <ServerIcon />\n</button>"
+    },
+    {
+      "name": "PlugIcon",
+      "registryName": "icon-plug",
+      "category": "Status",
+      "description": "The two halves pull apart and show their pins.",
+      "keywords": "connect disconnect integration unplug cable",
+      "prop": "state",
+      "states": [
+        "connected",
+        "disconnected"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { PlugIcon } from \"@/components/icons/plug-icon\";\n\n<PlugIcon state={connected ? \"connected\" : \"disconnected\"} />"
+    },
+    {
+      "name": "BugIcon",
+      "registryName": "icon-bug",
+      "category": "Developer",
+      "description": "The legs wriggle.",
+      "keywords": "issue debug error insect",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { BugIcon } from \"@/components/icons/bug-icon\";\n\n<button className=\"group\">\n  <BugIcon />\n</button>"
+    },
+    {
+      "name": "WebhookIcon",
+      "registryName": "icon-webhook",
+      "category": "Developer",
+      "description": "Turns a little and comes back.",
+      "keywords": "api integration event",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { WebhookIcon } from \"@/components/icons/webhook-icon\";\n\n<button className=\"group\">\n  <WebhookIcon />\n</button>"
+    },
+    {
+      "name": "BotIcon",
+      "registryName": "icon-bot",
+      "category": "Social",
+      "description": "Blinks.",
+      "keywords": "robot ai assistant agent chat",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { BotIcon } from \"@/components/icons/bot-icon\";\n\n<button className=\"group\">\n  <BotIcon />\n</button>"
+    },
+    {
+      "name": "FlaskIcon",
+      "registryName": "icon-flask",
+      "category": "Developer",
+      "description": "The liquid sloshes from side to side.",
+      "keywords": "experiment beta labs test science",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { FlaskIcon } from \"@/components/icons/flask-icon\";\n\n<button className=\"group\">\n  <FlaskIcon />\n</button>"
+    },
+    {
+      "name": "HelpIcon",
+      "registryName": "icon-help",
+      "category": "Status",
+      "description": "The question mark finishes itself again and its dot hops.",
+      "keywords": "question faq support",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { HelpIcon } from \"@/components/icons/help-icon\";\n\n<button className=\"group\">\n  <HelpIcon />\n</button>"
+    },
+    {
+      "name": "LifeBuoyIcon",
+      "registryName": "icon-life-buoy",
+      "category": "Status",
+      "description": "Turns a little and comes back.",
+      "keywords": "support help rescue contact",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { LifeBuoyIcon } from \"@/components/icons/life-buoy-icon\";\n\n<button className=\"group\">\n  <LifeBuoyIcon />\n</button>"
+    },
+    {
+      "name": "ChecksIcon",
+      "registryName": "icon-checks",
+      "category": "Social",
+      "description": "A second check draws behind the first, as in a chat.",
+      "keywords": "read receipt delivered seen message done",
+      "prop": "state",
+      "states": [
+        "sent",
+        "delivered"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { ChecksIcon } from \"@/components/icons/checks-icon\";\n\n<ChecksIcon state={delivered ? \"delivered\" : \"sent\"} />"
+    },
+    {
+      "name": "ListChecksIcon",
+      "registryName": "icon-list-checks",
+      "category": "Interface",
+      "description": "The checks are ticked one after the other.",
+      "keywords": "todo tasks checklist",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ListChecksIcon } from \"@/components/icons/list-checks-icon\";\n\n<button className=\"group\">\n  <ListChecksIcon />\n</button>"
+    },
+    {
+      "name": "SmileIcon",
+      "registryName": "icon-smile",
+      "category": "Social",
+      "description": "The mouth flattens or turns down.",
+      "keywords": "face emoji mood feedback happy sad rating",
+      "prop": "state",
+      "states": [
+        "happy",
+        "neutral",
+        "sad"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { SmileIcon } from \"@/components/icons/smile-icon\";\n\n<SmileIcon state={mood} />"
+    },
+    {
+      "name": "InboxIcon",
+      "registryName": "icon-inbox",
+      "category": "Interface",
+      "description": "A letter drops into the tray.",
+      "keywords": "mail messages tray empty",
+      "prop": "state",
+      "states": [
+        "empty",
+        "full"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { InboxIcon } from \"@/components/icons/inbox-icon\";\n\n<InboxIcon state={messages.length ? \"full\" : \"empty\"} />"
+    },
+    {
+      "name": "FlagIcon",
+      "registryName": "icon-flag",
+      "category": "Actions",
+      "description": "The cloth waves from the pole.",
+      "keywords": "report mark milestone",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { FlagIcon } from \"@/components/icons/flag-icon\";\n\n<button className=\"group\">\n  <FlagIcon />\n</button>"
+    },
+    {
+      "name": "MapPinIcon",
+      "registryName": "icon-map-pin",
+      "category": "Interface",
+      "description": "Lifts off and settles back on its point.",
+      "keywords": "location place address marker",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { MapPinIcon } from \"@/components/icons/map-pin-icon\";\n\n<button className=\"group\">\n  <MapPinIcon />\n</button>"
+    },
+    {
+      "name": "ChartIcon",
+      "registryName": "icon-chart",
+      "category": "Status",
+      "description": "The bars dip and grow back one after another.",
+      "keywords": "analytics bar graph stats report",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ChartIcon } from \"@/components/icons/chart-icon\";\n\n<button className=\"group\">\n  <ChartIcon />\n</button>"
+    },
+    {
+      "name": "ActivityIcon",
+      "registryName": "icon-activity",
+      "category": "Status",
+      "description": "The pulse runs along the line again.",
+      "keywords": "heartbeat pulse health monitor",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ActivityIcon } from \"@/components/icons/activity-icon\";\n\n<button className=\"group\">\n  <ActivityIcon />\n</button>"
+    },
+    {
+      "name": "GaugeIcon",
+      "registryName": "icon-gauge",
+      "category": "Status",
+      "description": "The needle swings to match the level.",
+      "keywords": "speed performance usage dashboard meter",
+      "prop": "state",
+      "states": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { GaugeIcon } from \"@/components/icons/gauge-icon\";\n\n<GaugeIcon state={usage > 80 ? \"high\" : \"low\"} />"
+    },
+    {
+      "name": "CreditCardIcon",
+      "registryName": "icon-credit-card",
+      "category": "Commerce",
+      "description": "The stripe slides across the card.",
+      "keywords": "payment billing pay checkout",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { CreditCardIcon } from \"@/components/icons/credit-card-icon\";\n\n<button className=\"group\">\n  <CreditCardIcon />\n</button>"
+    },
+    {
+      "name": "PackageIcon",
+      "registryName": "icon-package",
+      "category": "Commerce",
+      "description": "Hops while its tape is stuck down again.",
+      "keywords": "box product npm delivery order",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { PackageIcon } from \"@/components/icons/package-icon\";\n\n<button className=\"group\">\n  <PackageIcon />\n</button>"
+    },
+    {
+      "name": "TruckIcon",
+      "registryName": "icon-truck",
+      "category": "Commerce",
+      "description": "Pulls forward over a small bump.",
+      "keywords": "shipping delivery order",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { TruckIcon } from \"@/components/icons/truck-icon\";\n\n<button className=\"group\">\n  <TruckIcon />\n</button>"
+    },
+    {
+      "name": "GiftIcon",
+      "registryName": "icon-gift",
+      "category": "Commerce",
+      "description": "The lid lifts and settles back on the box.",
+      "keywords": "present reward referral bonus",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { GiftIcon } from \"@/components/icons/gift-icon\";\n\n<button className=\"group\">\n  <GiftIcon />\n</button>"
+    },
+    {
+      "name": "TrophyIcon",
+      "registryName": "icon-trophy",
+      "category": "Status",
+      "description": "Is lifted up with a small shake.",
+      "keywords": "award win achievement reward leaderboard",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { TrophyIcon } from \"@/components/icons/trophy-icon\";\n\n<button className=\"group\">\n  <TrophyIcon />\n</button>"
+    },
+    {
+      "name": "LightbulbIcon",
+      "registryName": "icon-lightbulb",
+      "category": "Status",
+      "description": "The bulb lights up and sends out short rays.",
+      "keywords": "idea tip hint light",
+      "prop": "state",
+      "states": [
+        "off",
+        "on"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { LightbulbIcon } from \"@/components/icons/lightbulb-icon\";\n\n<LightbulbIcon state={on ? \"on\" : \"off\"} />"
+    },
+    {
+      "name": "ScanIcon",
+      "registryName": "icon-scan",
+      "category": "Actions",
+      "description": "The frame closes in around a pulsing line, then a check draws.",
+      "keywords": "qr code barcode camera face verify",
+      "prop": "state",
+      "states": [
+        "idle",
+        "scanning",
+        "done"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { ScanIcon } from \"@/components/icons/scan-icon\";\n\n<ScanIcon state={scanning ? \"scanning\" : \"idle\"} />"
+    },
+    {
+      "name": "CameraIcon",
+      "registryName": "icon-camera",
+      "category": "Media",
+      "description": "The shutter snaps.",
+      "keywords": "photo picture capture",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { CameraIcon } from \"@/components/icons/camera-icon\";\n\n<button className=\"group\">\n  <CameraIcon />\n</button>"
+    },
+    {
+      "name": "RepeatIcon",
+      "registryName": "icon-repeat",
+      "category": "Media",
+      "description": "A 1 draws inside the loop, or the loop dims.",
+      "keywords": "loop music player again",
+      "prop": "state",
+      "states": [
+        "all",
+        "one",
+        "off"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { RepeatIcon } from \"@/components/icons/repeat-icon\";\n\n<RepeatIcon state={repeat} />"
+    },
+    {
+      "name": "ShuffleIcon",
+      "registryName": "icon-shuffle",
+      "category": "Media",
+      "description": "The long path draws itself across the short one again.",
+      "keywords": "random music player mix",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ShuffleIcon } from \"@/components/icons/shuffle-icon\";\n\n<button className=\"group\">\n  <ShuffleIcon />\n</button>"
+    },
+    {
+      "name": "AlignIcon",
+      "registryName": "icon-align",
+      "category": "Interface",
+      "description": "The lines of text slide to the side they line up with.",
+      "keywords": "text left center right editor justify",
+      "prop": "state",
+      "states": [
+        "left",
+        "center",
+        "right"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { AlignIcon } from \"@/components/icons/align-icon\";\n\n<AlignIcon state={align} />"
+    },
+    {
+      "name": "PaletteIcon",
+      "registryName": "icon-palette",
+      "category": "Interface",
+      "description": "The dabs of paint swell in turn.",
+      "keywords": "theme color design paint art",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { PaletteIcon } from \"@/components/icons/palette-icon\";\n\n<button className=\"group\">\n  <PaletteIcon />\n</button>"
+    },
+    {
+      "name": "WrenchIcon",
+      "registryName": "icon-wrench",
+      "category": "Interface",
+      "description": "Tightens a bolt with two short turns.",
+      "keywords": "tool fix settings repair maintenance",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { WrenchIcon } from \"@/components/icons/wrench-icon\";\n\n<button className=\"group\">\n  <WrenchIcon />\n</button>"
+    },
+    {
+      "name": "ZoomIcon",
+      "registryName": "icon-zoom",
+      "category": "Actions",
+      "description": "The plus turns into a minus.",
+      "keywords": "magnify in out enlarge",
+      "prop": "state",
+      "states": [
+        "in",
+        "out"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { ZoomIcon } from \"@/components/icons/zoom-icon\";\n\n<ZoomIcon state={zoomed ? \"out\" : \"in\"} />"
+    },
+    {
+      "name": "HistoryIcon",
+      "registryName": "icon-history",
+      "category": "Interface",
+      "description": "The hands run backwards.",
+      "keywords": "recent past clock versions",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { HistoryIcon } from \"@/components/icons/history-icon\";\n\n<button className=\"group\">\n  <HistoryIcon />\n</button>"
+    },
+    {
+      "name": "HourglassIcon",
+      "registryName": "icon-hourglass",
+      "category": "Status",
+      "description": "Turns over, so it lands looking the same.",
+      "keywords": "wait timer loading pending",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { HourglassIcon } from \"@/components/icons/hourglass-icon\";\n\n<button className=\"group\">\n  <HourglassIcon />\n</button>"
+    },
+    {
+      "name": "PrinterIcon",
+      "registryName": "icon-printer",
+      "category": "Actions",
+      "description": "The sheet is pulled in and slides back out.",
+      "keywords": "print paper receipt",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { PrinterIcon } from \"@/components/icons/printer-icon\";\n\n<button className=\"group\">\n  <PrinterIcon />\n</button>"
+    },
+    {
+      "name": "LogInIcon",
+      "registryName": "icon-log-in",
+      "category": "Actions",
+      "description": "The arrow steps through the door.",
+      "keywords": "sign in enter account",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { LogInIcon } from \"@/components/icons/log-in-icon\";\n\n<button className=\"group\">\n  <LogInIcon />\n</button>"
+    },
+    {
+      "name": "CursorIcon",
+      "registryName": "icon-cursor",
+      "category": "Actions",
+      "description": "Presses down and the click lines follow.",
+      "keywords": "click pointer mouse tap",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { CursorIcon } from \"@/components/icons/cursor-icon\";\n\n<button className=\"group\">\n  <CursorIcon />\n</button>"
+    },
+    {
+      "name": "GripIcon",
+      "registryName": "icon-grip",
+      "category": "Interface",
+      "description": "The dots spread to make room for a finger.",
+      "keywords": "drag handle reorder move dots",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { GripIcon } from \"@/components/icons/grip-icon\";\n\n<button className=\"group\">\n  <GripIcon />\n</button>"
+    },
+    {
+      "name": "BuildingIcon",
+      "registryName": "icon-building",
+      "category": "Interface",
+      "description": "The windows flicker softly, floor by floor.",
+      "keywords": "company organization office workspace",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { BuildingIcon } from \"@/components/icons/building-icon\";\n\n<button className=\"group\">\n  <BuildingIcon />\n</button>"
+    },
+    {
+      "name": "ThermometerIcon",
+      "registryName": "icon-thermometer",
+      "category": "Status",
+      "description": "The mercury rises and falls.",
+      "keywords": "temperature weather hot cold",
+      "prop": "state",
+      "states": [
+        "cold",
+        "warm",
+        "hot"
+      ],
+      "movesOnHover": false,
+      "usageCode": "import { ThermometerIcon } from \"@/components/icons/thermometer-icon\";\n\n<ThermometerIcon state={degrees > 30 ? \"hot\" : \"cold\"} />"
+    },
+    {
+      "name": "PawIcon",
+      "registryName": "icon-paw",
+      "category": "Interface",
+      "description": "The toes press down one by one.",
+      "keywords": "pet animal dog cat",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { PawIcon } from \"@/components/icons/paw-icon\";\n\n<button className=\"group\">\n  <PawIcon />\n</button>"
+    },
+    {
+      "name": "GithubLogo",
+      "registryName": "logo-github",
+      "category": "Logos",
+      "description": "The outline draws itself, then the logo fills in.",
+      "keywords": "git code repository brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { GithubLogo } from \"@/components/icons/github-logo\";\n\n<button className=\"group\">\n  <GithubLogo />\n</button>"
+    },
+    {
+      "name": "XLogo",
+      "registryName": "logo-x",
+      "category": "Logos",
+      "description": "The outline draws itself, then the logo fills in.",
+      "keywords": "twitter tweet brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { XLogo } from \"@/components/icons/x-logo\";\n\n<button className=\"group\">\n  <XLogo />\n</button>"
+    },
+    {
+      "name": "YoutubeLogo",
+      "registryName": "logo-youtube",
+      "category": "Logos",
+      "description": "Presses in like a play button.",
+      "keywords": "video brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { YoutubeLogo } from \"@/components/icons/youtube-logo\";\n\n<button className=\"group\">\n  <YoutubeLogo />\n</button>"
+    },
+    {
+      "name": "InstagramLogo",
+      "registryName": "logo-instagram",
+      "category": "Logos",
+      "description": "The lens zooms and the flash goes off.",
+      "keywords": "photo meta brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { InstagramLogo } from \"@/components/icons/instagram-logo\";\n\n<button className=\"group\">\n  <InstagramLogo />\n</button>"
+    },
+    {
+      "name": "TiktokLogo",
+      "registryName": "logo-tiktok",
+      "category": "Logos",
+      "description": "Its blue and red shadows slide out from behind.",
+      "keywords": "video brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { TiktokLogo } from \"@/components/icons/tiktok-logo\";\n\n<button className=\"group\">\n  <TiktokLogo />\n</button>"
+    },
+    {
+      "name": "FacebookLogo",
+      "registryName": "logo-facebook",
+      "category": "Logos",
+      "description": "The outline draws itself, then the logo fills in.",
+      "keywords": "meta brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { FacebookLogo } from \"@/components/icons/facebook-logo\";\n\n<button className=\"group\">\n  <FacebookLogo />\n</button>"
+    },
+    {
+      "name": "DiscordLogo",
+      "registryName": "logo-discord",
+      "category": "Logos",
+      "description": "Blinks twice.",
+      "keywords": "chat community server brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { DiscordLogo } from \"@/components/icons/discord-logo\";\n\n<button className=\"group\">\n  <DiscordLogo />\n</button>"
+    },
+    {
+      "name": "BlueskyLogo",
+      "registryName": "logo-bluesky",
+      "category": "Logos",
+      "description": "Flaps its wings twice.",
+      "keywords": "bsky butterfly brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { BlueskyLogo } from \"@/components/icons/bluesky-logo\";\n\n<button className=\"group\">\n  <BlueskyLogo />\n</button>"
+    },
+    {
+      "name": "ThreadsLogo",
+      "registryName": "logo-threads",
+      "category": "Logos",
+      "description": "The outline draws itself, then the logo fills in.",
+      "keywords": "meta brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ThreadsLogo } from \"@/components/icons/threads-logo\";\n\n<button className=\"group\">\n  <ThreadsLogo />\n</button>"
+    },
+    {
+      "name": "RedditLogo",
+      "registryName": "logo-reddit",
+      "category": "Logos",
+      "description": "Blinks twice and smiles.",
+      "keywords": "community brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { RedditLogo } from \"@/components/icons/reddit-logo\";\n\n<button className=\"group\">\n  <RedditLogo />\n</button>"
+    },
+    {
+      "name": "WhatsappLogo",
+      "registryName": "logo-whatsapp",
+      "category": "Logos",
+      "description": "The phone rings.",
+      "keywords": "chat message meta brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { WhatsappLogo } from \"@/components/icons/whatsapp-logo\";\n\n<button className=\"group\">\n  <WhatsappLogo />\n</button>"
+    },
+    {
+      "name": "TelegramLogo",
+      "registryName": "logo-telegram",
+      "category": "Logos",
+      "description": "Swoops up and glides back.",
+      "keywords": "chat message brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { TelegramLogo } from \"@/components/icons/telegram-logo\";\n\n<button className=\"group\">\n  <TelegramLogo />\n</button>"
+    },
+    {
+      "name": "PinterestLogo",
+      "registryName": "logo-pinterest",
+      "category": "Logos",
+      "description": "The outline draws itself, then the logo fills in.",
+      "keywords": "pin brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { PinterestLogo } from \"@/components/icons/pinterest-logo\";\n\n<button className=\"group\">\n  <PinterestLogo />\n</button>"
+    },
+    {
+      "name": "TwitchLogo",
+      "registryName": "logo-twitch",
+      "category": "Logos",
+      "description": "Blinks twice.",
+      "keywords": "stream live brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { TwitchLogo } from \"@/components/icons/twitch-logo\";\n\n<button className=\"group\">\n  <TwitchLogo />\n</button>"
+    },
+    {
+      "name": "SpotifyLogo",
+      "registryName": "logo-spotify",
+      "category": "Logos",
+      "description": "The sound waves play one after another.",
+      "keywords": "music brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { SpotifyLogo } from \"@/components/icons/spotify-logo\";\n\n<button className=\"group\">\n  <SpotifyLogo />\n</button>"
+    },
+    {
+      "name": "KofiLogo",
+      "registryName": "logo-kofi",
+      "category": "Logos",
+      "description": "The heart beats twice.",
+      "keywords": "donate support coffee brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { KofiLogo } from \"@/components/icons/kofi-logo\";\n\n<button className=\"group\">\n  <KofiLogo />\n</button>"
+    },
+    {
+      "name": "ClaudeLogo",
+      "registryName": "logo-claude",
+      "category": "Logos",
+      "description": "The rays turn and gather, then open up again.",
+      "keywords": "anthropic ai code brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ClaudeLogo } from \"@/components/icons/claude-logo\";\n\n<button className=\"group\">\n  <ClaudeLogo />\n</button>"
+    },
+    {
+      "name": "GeminiLogo",
+      "registryName": "logo-gemini",
+      "category": "Logos",
+      "description": "Twinkles while it turns by one point.",
+      "keywords": "google ai brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { GeminiLogo } from \"@/components/icons/gemini-logo\";\n\n<button className=\"group\">\n  <GeminiLogo />\n</button>"
+    },
+    {
+      "name": "PerplexityLogo",
+      "registryName": "logo-perplexity",
+      "category": "Logos",
+      "description": "The pages fold in and open again.",
+      "keywords": "ai search brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { PerplexityLogo } from \"@/components/icons/perplexity-logo\";\n\n<button className=\"group\">\n  <PerplexityLogo />\n</button>"
+    },
+    {
+      "name": "GoogleLogo",
+      "registryName": "logo-google",
+      "category": "Logos",
+      "description": "The outline draws itself, then the logo fills in.",
+      "keywords": "sign in login brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { GoogleLogo } from \"@/components/icons/google-logo\";\n\n<button className=\"group\">\n  <GoogleLogo />\n</button>"
+    },
+    {
+      "name": "AppleLogo",
+      "registryName": "logo-apple",
+      "category": "Logos",
+      "description": "The leaf sways.",
+      "keywords": "ios mac sign in brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { AppleLogo } from \"@/components/icons/apple-logo\";\n\n<button className=\"group\">\n  <AppleLogo />\n</button>"
+    },
+    {
+      "name": "AndroidLogo",
+      "registryName": "logo-android",
+      "category": "Logos",
+      "description": "Pops up and blinks twice.",
+      "keywords": "robot google mobile brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { AndroidLogo } from \"@/components/icons/android-logo\";\n\n<button className=\"group\">\n  <AndroidLogo />\n</button>"
+    },
+    {
+      "name": "ReactLogo",
+      "registryName": "logo-react",
+      "category": "Logos",
+      "description": "The orbits turn around a beating core.",
+      "keywords": "javascript framework brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ReactLogo } from \"@/components/icons/react-logo\";\n\n<button className=\"group\">\n  <ReactLogo />\n</button>"
+    },
+    {
+      "name": "NextjsLogo",
+      "registryName": "logo-nextjs",
+      "category": "Logos",
+      "description": "The outline draws itself, then the logo fills in.",
+      "keywords": "react vercel framework next.js brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { NextjsLogo } from \"@/components/icons/nextjs-logo\";\n\n<button className=\"group\">\n  <NextjsLogo />\n</button>"
+    },
+    {
+      "name": "TypescriptLogo",
+      "registryName": "logo-typescript",
+      "category": "Logos",
+      "description": "The T and the S are typed again.",
+      "keywords": "ts language brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { TypescriptLogo } from \"@/components/icons/typescript-logo\";\n\n<button className=\"group\">\n  <TypescriptLogo />\n</button>"
+    },
+    {
+      "name": "TailwindLogo",
+      "registryName": "logo-tailwind",
+      "category": "Logos",
+      "description": "The two waves roll past each other.",
+      "keywords": "css brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { TailwindLogo } from \"@/components/icons/tailwind-logo\";\n\n<button className=\"group\">\n  <TailwindLogo />\n</button>"
+    },
+    {
+      "name": "ShadcnLogo",
+      "registryName": "logo-shadcn",
+      "category": "Logos",
+      "description": "The two lines slide past each other.",
+      "keywords": "ui components brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ShadcnLogo } from \"@/components/icons/shadcn-logo\";\n\n<button className=\"group\">\n  <ShadcnLogo />\n</button>"
+    },
+    {
+      "name": "BunLogo",
+      "registryName": "logo-bun",
+      "category": "Logos",
+      "description": "Blinks twice and tilts its head.",
+      "keywords": "javascript runtime brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { BunLogo } from \"@/components/icons/bun-logo\";\n\n<button className=\"group\">\n  <BunLogo />\n</button>"
+    },
+    {
+      "name": "NpmLogo",
+      "registryName": "logo-npm",
+      "category": "Logos",
+      "description": "The outline draws itself, then the logo fills in.",
+      "keywords": "package node brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { NpmLogo } from \"@/components/icons/npm-logo\";\n\n<button className=\"group\">\n  <NpmLogo />\n</button>"
+    },
+    {
+      "name": "GitLogo",
+      "registryName": "logo-git",
+      "category": "Logos",
+      "description": "The outline draws itself, then the logo fills in.",
+      "keywords": "version control brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { GitLogo } from \"@/components/icons/git-logo\";\n\n<button className=\"group\">\n  <GitLogo />\n</button>"
+    },
+    {
+      "name": "DockerLogo",
+      "registryName": "logo-docker",
+      "category": "Logos",
+      "description": "Bobs like a whale on the water.",
+      "keywords": "container brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { DockerLogo } from \"@/components/icons/docker-logo\";\n\n<button className=\"group\">\n  <DockerLogo />\n</button>"
+    },
+    {
+      "name": "PostgresqlLogo",
+      "registryName": "logo-postgresql",
+      "category": "Logos",
+      "description": "Nods its head.",
+      "keywords": "postgres database sql brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { PostgresqlLogo } from \"@/components/icons/postgresql-logo\";\n\n<button className=\"group\">\n  <PostgresqlLogo />\n</button>"
+    },
+    {
+      "name": "SupabaseLogo",
+      "registryName": "logo-supabase",
+      "category": "Logos",
+      "description": "The outline draws itself, then the logo fills in.",
+      "keywords": "database backend brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { SupabaseLogo } from \"@/components/icons/supabase-logo\";\n\n<button className=\"group\">\n  <SupabaseLogo />\n</button>"
+    },
+    {
+      "name": "VercelLogo",
+      "registryName": "logo-vercel",
+      "category": "Logos",
+      "description": "The outline draws itself, then the logo fills in.",
+      "keywords": "hosting deploy triangle brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { VercelLogo } from \"@/components/icons/vercel-logo\";\n\n<button className=\"group\">\n  <VercelLogo />\n</button>"
+    },
+    {
+      "name": "FigmaLogo",
+      "registryName": "logo-figma",
+      "category": "Logos",
+      "description": "The shapes fill with their colors one by one.",
+      "keywords": "design brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { FigmaLogo } from \"@/components/icons/figma-logo\";\n\n<button className=\"group\">\n  <FigmaLogo />\n</button>"
+    },
+    {
+      "name": "NotionLogo",
+      "registryName": "logo-notion",
+      "category": "Logos",
+      "description": "The N turns on its page.",
+      "keywords": "docs notes brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { NotionLogo } from \"@/components/icons/notion-logo\";\n\n<button className=\"group\">\n  <NotionLogo />\n</button>"
+    },
+    {
+      "name": "StripeLogo",
+      "registryName": "logo-stripe",
+      "category": "Logos",
+      "description": "The outline draws itself, then the logo fills in.",
+      "keywords": "payment brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { StripeLogo } from \"@/components/icons/stripe-logo\";\n\n<button className=\"group\">\n  <StripeLogo />\n</button>"
+    },
+    {
+      "name": "ShopifyLogo",
+      "registryName": "logo-shopify",
+      "category": "Logos",
+      "description": "The bag swings from its handle.",
+      "keywords": "store shop brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { ShopifyLogo } from \"@/components/icons/shopify-logo\";\n\n<button className=\"group\">\n  <ShopifyLogo />\n</button>"
+    },
+    {
+      "name": "WordpressLogo",
+      "registryName": "logo-wordpress",
+      "category": "Logos",
+      "description": "The outline draws itself, then the logo fills in.",
+      "keywords": "cms blog brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { WordpressLogo } from \"@/components/icons/wordpress-logo\";\n\n<button className=\"group\">\n  <WordpressLogo />\n</button>"
+    },
+    {
+      "name": "UpworkLogo",
+      "registryName": "logo-upwork",
+      "category": "Logos",
+      "description": "The outline draws itself, then the logo fills in.",
+      "keywords": "freelance jobs brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { UpworkLogo } from \"@/components/icons/upwork-logo\";\n\n<button className=\"group\">\n  <UpworkLogo />\n</button>"
+    },
+    {
+      "name": "LeetcodeLogo",
+      "registryName": "logo-leetcode",
+      "category": "Logos",
+      "description": "The dash is typed again.",
+      "keywords": "coding practice brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { LeetcodeLogo } from \"@/components/icons/leetcode-logo\";\n\n<button className=\"group\">\n  <LeetcodeLogo />\n</button>"
+    },
+    {
+      "name": "CodeforcesLogo",
+      "registryName": "logo-codeforces",
+      "category": "Logos",
+      "description": "The bars drop and grow back one after another.",
+      "keywords": "coding contest brand logo",
+      "prop": null,
+      "states": null,
+      "movesOnHover": true,
+      "usageCode": "import { CodeforcesLogo } from \"@/components/icons/codeforces-logo\";\n\n<button className=\"group\">\n  <CodeforcesLogo />\n</button>"
     }
   ],
   "registry": [

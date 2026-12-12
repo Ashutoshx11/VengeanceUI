@@ -4,6 +4,7 @@
  * - public/r/registry.json
  * - src/lib/components-catalog.ts
  * - src/lib/component-docs.ts
+ * - src/lib/icons-catalog.ts
  *
  * Run from packages/mcp: npm run generate-index
  * Or from repo root: node packages/mcp/scripts/generate-index.mjs
@@ -12,6 +13,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import ts from "typescript";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const packageRoot = path.resolve(__dirname, "..");
@@ -20,6 +22,7 @@ const repoRoot = path.resolve(packageRoot, "../..");
 const registryPath = path.join(repoRoot, "public/r/registry.json");
 const catalogPath = path.join(repoRoot, "src/lib/components-catalog.ts");
 const docsPath = path.join(repoRoot, "src/lib/component-docs.ts");
+const iconsPath = path.join(repoRoot, "src/lib/icons-catalog.ts");
 const outPath = path.join(packageRoot, "data/index.json");
 
 function read(file) {
@@ -108,7 +111,28 @@ function parseDocs(source) {
   return docs;
 }
 
-function main() {
+async function loadIcons(source) {
+  // The catalog has no imports, so its compiled output runs on its own.
+  const { outputText } = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 },
+  });
+  const catalog = await import(
+    `data:text/javascript;base64,${Buffer.from(outputText).toString("base64")}`
+  );
+  return catalog.ICONS.map((icon) => ({
+    name: icon.componentName,
+    registryName: catalog.iconRegistryName(icon),
+    category: icon.category,
+    description: icon.description,
+    keywords: icon.keywords,
+    prop: icon.prop ?? null,
+    states: icon.states ?? null,
+    movesOnHover: icon.movesOnHover ?? false,
+    usageCode: catalog.iconUsage(icon),
+  }));
+}
+
+async function main() {
   const registry = JSON.parse(read(registryPath));
   if (!Array.isArray(registry)) {
     throw new Error("registry.json must be an array");
@@ -116,6 +140,7 @@ function main() {
 
   const categories = parseCatalog(read(catalogPath));
   const docs = parseDocs(read(docsPath));
+  const icons = await loadIcons(read(iconsPath));
 
   const catalogItems = categories.flatMap((c) => c.items);
   const byComponentName = new Map();
@@ -158,7 +183,6 @@ function main() {
   });
 
   const index = {
-    generatedAt: new Date().toISOString(),
     registryBaseUrl:
       "https://raw.githubusercontent.com/Ashutoshx11/VengeanceUI/main/public/r",
     categories: categories.map((c) => ({
@@ -166,6 +190,7 @@ function main() {
       count: c.items.length,
     })),
     components: catalogItems.map((item) => bySlug.get(item.slug)),
+    icons,
     registry: registryEntries,
     lookups: {
       bySlug: Object.fromEntries(
@@ -183,17 +208,26 @@ function main() {
     },
   };
 
-  fs.mkdirSync(path.dirname(outPath), { recursive: true });
-  fs.writeFileSync(outPath, JSON.stringify(index, null, 2) + "\n");
-
-  console.log(
-    `Wrote ${outPath} (${index.components.length} catalog, ${index.registry.length} registry)`,
-  );
-
+  // Check before writing, so a failed run leaves the last good index in place.
   const animated = bySlug.get("my-animated-button");
   if (!animated || animated.componentName !== "animated-button") {
     throw new Error("slug my-animated-button must map to animated-button");
   }
+
+  const registryNames = new Set(registry.map((r) => r.name));
+  const missing = icons.filter((icon) => !registryNames.has(icon.registryName));
+  if (icons.length === 0 || missing.length > 0) {
+    throw new Error(
+      `Icons missing from registry.json: ${missing.map((i) => i.registryName).join(", ") || "all"}`,
+    );
+  }
+
+  fs.mkdirSync(path.dirname(outPath), { recursive: true });
+  fs.writeFileSync(outPath, JSON.stringify(index, null, 2) + "\n");
+
+  console.log(
+    `Wrote ${outPath} (${index.components.length} catalog, ${index.icons.length} icons, ${index.registry.length} registry)`,
+  );
 }
 
-main();
+await main();

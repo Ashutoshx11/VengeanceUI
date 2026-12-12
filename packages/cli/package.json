@@ -2,9 +2,28 @@
   "name": "vengeanceui",
   "version": "0.1.0",
   "description": "CLI to install the VengeanceUI agent skill, MCP server config, and agent instructions",
+  "keywords": [
+    "vengeanceui",
+    "cli",
+    "mcp",
+    "agent-skill",
+    "shadcn",
+    "react",
+    "tailwindcss",
+    "animation"
+  ],
+  "homepage": "https://www.vengenceui.com/docs/cli",
+  "bugs": {
+    "url": "https://github.com/Ashutoshx11/VengeanceUI/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ashutoshx11/VengeanceUI.git",
+    "directory": "packages/cli"
+  },
   "type": "module",
   "bin": {
-    "vengeanceui": "./dist/index.js"
+    "vengeanceui": "dist/index.js"
   },
   "main": "./dist/index.js",
   "files": [

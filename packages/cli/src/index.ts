@@ -1,13 +1,20 @@
 #!/usr/bin/env node
-import { resolve } from "node:path";
+import { readFileSync } from "node:fs";
+import { join, resolve } from "node:path";
 import { InteractiveCommand, InteractiveOption } from "interactive-commander";
 import { runInit } from "./init.js";
 import { error } from "./log.js";
+import { packageRoot } from "./paths.js";
 import { promptAgent, promptMcp } from "./prompt.js";
 import { resolveSetupFromArgv, toTarget } from "./types.js";
 
+const { version } = JSON.parse(
+  readFileSync(join(packageRoot, "package.json"), "utf8"),
+) as { version: string };
+
 const program = new InteractiveCommand()
   .name("vengeanceui")
+  .version(version)
   .description(
     "Install the VengeanceUI agent skill, MCP server config, and instructions",
   );
@@ -98,6 +105,7 @@ program
   );
 
 const argv = process.argv.slice();
+
 const skipInteractive =
   argv.includes("-y") ||
   argv.includes("--yes") ||
@@ -109,13 +117,18 @@ if (skipInteractive && !argv.includes("--no-interactive")) {
   argv.push("--no-interactive");
 }
 
-try {
-  await program
-    .interactive("-I, --no-interactive", "disable interactive prompts")
-    .parseAsync(argv);
-} catch (err) {
-  const message = err instanceof Error ? err.message : String(err);
-  if (message.includes("commander.help")) process.exit(0);
-  error(message);
-  process.exit(1);
+// interactive-commander treats a finished --version as an error and exits with 1.
+if (argv[2] === "--version" || argv[2] === "-V") {
+  console.log(version);
+} else {
+  try {
+    await program
+      .interactive("-I, --no-interactive", "disable interactive prompts")
+      .parseAsync(argv);
+  } catch (err) {
+    const message = err instanceof Error ? err.message : String(err);
+    if (message.includes("commander.help")) process.exit(0);
+    error(message);
+    process.exit(1);
+  }
 }

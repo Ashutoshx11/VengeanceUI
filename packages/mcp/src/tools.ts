@@ -1,9 +1,17 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import { resolveComponent, resolveRegistryName } from "./index-data.js";
+import { resolveComponent, resolveIcon, resolveRegistryName } from "./index-data.js";
 import { fetchComponentSource, getShadcnAddCommand } from "./registry.js";
-import { listCategories, listRegistry, searchComponents } from "./search.js";
+import {
+  listCategories,
+  listRegistry,
+  searchComponents,
+  searchIcons,
+} from "./search.js";
 import type { PackageManager } from "./types.js";
+
+const NAME_INPUT =
+  "Catalog slug or registry componentName (animated-button), or an icon or logo (TrashIcon, icon-trash, logo-github)";
 
 function text(data: unknown) {
   return {
@@ -15,6 +23,15 @@ function text(data: unknown) {
       },
     ],
   };
+}
+
+/**
+ * Tool input without its exact type: inferring it through the SDK's types
+ * recurses too deeply for TypeScript. Each handler types its own arguments.
+ */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+function input(fields: Record<string, z.ZodTypeAny>): any {
+  return fields;
 }
 
 function errorText(message: string) {
@@ -34,7 +51,7 @@ export function registerTools(server: McpServer) {
   server.tool(
     "search_components",
     "Search VengeanceUI catalog components by name, slug, description, or category.",
-    {
+    input({
       query: z
         .string()
         .describe("Search text (name, slug, description, category)"),
@@ -42,7 +59,7 @@ export function registerTools(server: McpServer) {
         .string()
         .optional()
         .describe("Optional exact category name filter"),
-    } as any,
+    }),
     async ({ query, category }: { query: string; category?: string }) => {
       const results = searchComponents(query, category).map((c) => ({
         name: c.name,
@@ -57,18 +74,45 @@ export function registerTools(server: McpServer) {
   );
 
   server.tool(
+    "search_icons",
+    "Search VengeanceUI animated icons and brand logos by name, keyword, or category. An empty query lists them all.",
+    input({
+      query: z
+        .string()
+        .describe("What the icon shows or means (trash, loading, github)"),
+      category: z
+        .string()
+        .optional()
+        .describe(
+          "Optional: Interface, Actions, Status, Developer, Commerce, Social, Media, or Logos",
+        ),
+    }),
+    async ({ query, category }: { query: string; category?: string }) => {
+      const results = searchIcons(query, category).map((icon) => ({
+        name: icon.name,
+        registryName: icon.registryName,
+        category: icon.category,
+        description: icon.description,
+        states: icon.states,
+        movesOnHover: icon.movesOnHover,
+      }));
+      return text({ count: results.length, results });
+    },
+  );
+
+  server.tool(
     "get_component",
-    "Get full catalog/docs for a component by slug or registry componentName (e.g. my-animated-button or animated-button).",
-    {
+    "Get full docs for a component by slug or registry componentName (e.g. my-animated-button or animated-button), or for an icon by name (TrashIcon or icon-trash).",
+    input({
       name: z
         .string()
-        .describe("Catalog slug or registry componentName"),
-    } as any,
+        .describe(NAME_INPUT),
+    }),
     async ({ name }: { name: string }) => {
-      const component = resolveComponent(name);
+      const component = resolveComponent(name) ?? resolveIcon(name);
       if (!component) {
         return errorText(
-          `Component not found in catalog: ${name}. Try search_components or list_registry.`,
+          `Component not found in catalog: ${name}. Try search_components, search_icons or list_registry.`,
         );
       }
       return text(component);
@@ -77,16 +121,16 @@ export function registerTools(server: McpServer) {
 
   server.tool(
     "get_install_command",
-    "Return the shadcn CLI add command for a VengeanceUI registry component.",
-    {
+    "Return the shadcn CLI add command for a VengeanceUI component, icon or logo.",
+    input({
       name: z
         .string()
-        .describe("Catalog slug or registry componentName"),
+        .describe(NAME_INPUT),
       packageManager: z
         .enum(["npm", "pnpm", "bun", "yarn"])
         .optional()
         .describe("Package manager (default npm)"),
-    } as any,
+    }),
     async ({ name, packageManager }: { name: string; packageManager?: "npm" | "pnpm" | "bun" | "yarn" }) => {
       const componentName = resolveRegistryName(name);
       if (!componentName) {
@@ -104,12 +148,12 @@ export function registerTools(server: McpServer) {
 
   server.tool(
     "get_component_source",
-    "Fetch live registry JSON (including source files) from www.vengenceui.com/r/{name}.json.",
-    {
+    "Fetch the live registry JSON for a component or icon, including its source files.",
+    input({
       name: z
         .string()
-        .describe("Catalog slug or registry componentName"),
-    } as any,
+        .describe(NAME_INPUT),
+    }),
     async ({ name }: { name: string }) => {
       const componentName = resolveRegistryName(name);
       if (!componentName) {

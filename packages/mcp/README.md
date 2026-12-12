@@ -1,6 +1,6 @@
 # vengeanceui-mcp
 
-MCP server for [VengeanceUI](https://www.vengenceui.com): search the component catalog, read props/usage, get shadcn install commands, and fetch registry source.
+MCP server for [VengeanceUI](https://www.vengenceui.com): search the components, animated icons and brand logos, read props/usage, get shadcn install commands, and fetch registry source.
 
 Pairs with the Cursor skill at `.cursor/skills/vengeance-ui/`.
 
@@ -49,7 +49,7 @@ npm run build
 
 For global `~/.cursor/mcp.json`, use an absolute path to `dist/index.js` instead of `${workspaceFolder}`.
 
-### After npm publish
+### From npm
 
 ```json
 {
@@ -68,7 +68,8 @@ For global `~/.cursor/mcp.json`, use an absolute path to `dist/index.js` instead
 | ---------------------- | ----------------------------------------------------- |
 | `list_categories`      | Marketing catalog categories                          |
 | `search_components`    | Search by name / slug / description / category        |
-| `get_component`        | Full docs entry (slug **or** `componentName`)         |
+| `search_icons`         | Search animated icons and brand logos                 |
+| `get_component`        | Full docs entry (slug **or** `componentName`), or an icon |
 | `get_install_command`  | `shadcn add https://raw.githubusercontent.com/Ashutoshx11/VengeanceUI/main/public/r/{name}.json` |
 | `get_component_source` | Registry JSON from the repository                     |
 | `list_registry`        | All registry names (includes blocks)                  |
@@ -80,6 +81,7 @@ Rebuild `data/index.json` from repo sources whenever these change:
 - `public/r/registry.json`
 - `src/lib/components-catalog.ts`
 - `src/lib/component-docs.ts`
+- `src/lib/icons-catalog.ts`
 
 ```bash
 npm run generate-index
