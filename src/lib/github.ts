@@ -1,4 +1,4 @@
-export const GITHUB_REPO = 'Ashutoshx7/VengenceUI'
+export const GITHUB_REPO = 'Ashutoshx11/VengeanceUI'
 export const GITHUB_REPO_URL = `https://github.com/${GITHUB_REPO}`
 
 // Opens the "Request a component" issue form (see .github/ISSUE_TEMPLATE/component_request.yml).

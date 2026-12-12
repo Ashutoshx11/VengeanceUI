@@ -118,7 +118,7 @@ await withTemp(async (dir) => {
   assert(agents.includes("<!-- END:vengeance-ui -->"), "agents end marker");
   assert(
     claudeMd.includes(
-      "raw.githubusercontent.com/Ashutoshx7/VengeanceUI/main/public/r/{componentName}.json",
+      "raw.githubusercontent.com/Ashutoshx11/VengeanceUI/main/public/r/{componentName}.json",
     ),
     "install url",
   );

@@ -106,7 +106,7 @@ Options:
           title="components.json"
           code={`{
   "registries": {
-    "@vengeanceui": "https://raw.githubusercontent.com/Ashutoshx7/VengeanceUI/main/public/r/{name}.json"
+    "@vengeanceui": "https://raw.githubusercontent.com/Ashutoshx11/VengeanceUI/main/public/r/{name}.json"
   }
 }`}
         />

@@ -356,7 +356,7 @@ export function Testimonials() {
     credits: [
       {
         author: "Ashutoshx7",
-        github: "https://github.com/Ashutoshx7",
+        github: "https://github.com/Ashutoshx11",
       },
       {
         author: "Aceternity UI",
